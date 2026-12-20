@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>SQLite 数据模型与事务边界</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="437.34" lengthAdjust="spacingAndGlyphs">SQLite 数据模型与事务边界</text>
+<text x="1266.45" y="58.45" font-size="21.00" font-weight="400" textLength="789.55" lengthAdjust="spacingAndGlyphs">箭头从引用字段指向目标记录，表示程序维护的逻辑关联。PK：主键　UQ：唯一约束</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="34" y="111" width="1030" height="963" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="50.00" y="142.46" font-size="21.00" font-weight="700" textLength="384.15" lengthAdjust="spacingAndGlyphs">原生工单　team-board.ts / room-state.ts</text>
+<rect x="1091" y="111" width="975" height="963" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="1107.00" y="142.46" font-size="21.00" font-weight="700" textLength="280.71" lengthAdjust="spacingAndGlyphs">后台任务与进程登记　store.ts</text>
+<rect x="55" y="176" width="408" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="70.00" y="210.52" font-size="24.00" font-weight="700" textLength="248.06" lengthAdjust="spacingAndGlyphs">participants　成员身份</text>
+<polyline points="55,227 463,227" fill="none" stroke="black" stroke-width="1.2" />
+<text x="70.00" y="250.83" font-size="21.00" font-weight="400" textLength="236.74" lengthAdjust="spacingAndGlyphs">PK  ticket  TEXT  凭据摘要</text>
+<text x="70.00" y="283.58" font-size="21.00" font-weight="400" textLength="186.79" lengthAdjust="spacingAndGlyphs">room  TEXT  工单 ID</text>
+<text x="70.00" y="316.33" font-size="21.00" font-weight="400" textLength="231.08" lengthAdjust="spacingAndGlyphs">member  TEXT  成员标识</text>
+<text x="70.00" y="349.08" font-size="21.00" font-weight="400" textLength="218.53" lengthAdjust="spacingAndGlyphs">索引：(room, member)</text>
+<rect x="636" y="176" width="408" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="651.00" y="210.52" font-size="24.00" font-weight="700" textLength="206.53" lengthAdjust="spacingAndGlyphs">mailbox　成员信箱</text>
+<polyline points="636,227 1044,227" fill="none" stroke="black" stroke-width="1.2" />
+<text x="651.00" y="250.83" font-size="21.00" font-weight="400" textLength="256.76" lengthAdjust="spacingAndGlyphs">PK  seq  INTEGER  消息序号</text>
+<text x="651.00" y="283.58" font-size="21.00" font-weight="400" textLength="221.24" lengthAdjust="spacingAndGlyphs">room, sender, recipient</text>
+<text x="651.00" y="316.33" font-size="21.00" font-weight="400" textLength="251.51" lengthAdjust="spacingAndGlyphs">ref, note  TEXT  引用和内容</text>
+<text x="651.00" y="349.08" font-size="21.00" font-weight="400" textLength="299.74" lengthAdjust="spacingAndGlyphs">UQ  room, sender, recipient, ref</text>
+<rect x="290" y="464" width="514" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="305.00" y="498.52" font-size="24.00" font-weight="700" textLength="189.66" lengthAdjust="spacingAndGlyphs">rooms　工单主体</text>
+<polyline points="290,515 804,515" fill="none" stroke="black" stroke-width="1.2" />
+<text x="305.00" y="538.83" font-size="21.00" font-weight="400" textLength="108.36" lengthAdjust="spacingAndGlyphs">PK  id  TEXT</text>
+<text x="305.00" y="571.58" font-size="21.00" font-weight="400" textLength="297.04" lengthAdjust="spacingAndGlyphs">state  TEXT  保存 JSON 工单状态</text>
+<text x="305.00" y="604.33" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">任务池、预算、共享资料、质量历史</text>
+<text x="305.00" y="637.08" font-size="21.00" font-weight="400" textLength="315.74" lengthAdjust="spacingAndGlyphs">交接索引：resumeFrom、expires</text>
+<rect x="55" y="742" width="408" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="70.00" y="776.52" font-size="24.00" font-weight="700" textLength="251.91" lengthAdjust="spacingAndGlyphs">room_drafts　历史正文</text>
+<polyline points="55,793 463,793" fill="none" stroke="black" stroke-width="1.2" />
+<text x="70.00" y="816.83" font-size="21.00" font-weight="400" textLength="155.53" lengthAdjust="spacingAndGlyphs">PK  (room, hash)</text>
+<text x="70.00" y="849.58" font-size="21.00" font-weight="400" textLength="222.55" lengthAdjust="spacingAndGlyphs">content  TEXT  稿件正文</text>
+<text x="70.00" y="882.33" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">同一工单内按内容摘要去重</text>
+<text x="70.00" y="915.08" font-size="21.00" font-weight="400" textLength="166.03" lengthAdjust="spacingAndGlyphs">WITHOUT ROWID</text>
+<rect x="636" y="742" width="408" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="651.00" y="776.52" font-size="24.00" font-weight="700" textLength="273.66" lengthAdjust="spacingAndGlyphs">swarm_agents　代理映射</text>
+<polyline points="636,793 1044,793" fill="none" stroke="black" stroke-width="1.2" />
+<text x="651.00" y="816.83" font-size="21.00" font-weight="400" textLength="259.46" lengthAdjust="spacingAndGlyphs">PK  agent  TEXT  忽略大小写</text>
+<text x="651.00" y="849.58" font-size="21.00" font-weight="400" textLength="186.79" lengthAdjust="spacingAndGlyphs">room  TEXT  工单 ID</text>
+<text x="651.00" y="882.33" font-size="21.00" font-weight="400" textLength="252.08" lengthAdjust="spacingAndGlyphs">member  TEXT  工单内成员</text>
+<text x="651.00" y="915.08" font-size="21.00" font-weight="400" textLength="317.46" lengthAdjust="spacingAndGlyphs">记录原生 Agent 与成员的对应关系</text>
+<polyline points="259,358 259,405 365,405 365,464" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="365,464 359.0,451.0 371.0,451.0"/>
+<polyline points="259,742 259,697 365,697 365,646" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="365,646 371.0,659.0 359.0,659.0"/>
+<polyline points="840,358 840,405 729,405 729,464" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="729,464 723.0,451.0 735.0,451.0"/>
+<polyline points="840,742 840,697 729,697 729,646" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="729,646 735.0,659.0 723.0,659.0"/>
+<text x="468.12" y="409.10" font-size="20.00" font-weight="400" textLength="159.77" lengthAdjust="spacingAndGlyphs">room → rooms.id</text>
+<text x="468.12" y="703.10" font-size="20.00" font-weight="400" textLength="159.77" lengthAdjust="spacingAndGlyphs">room → rooms.id</text>
+<rect x="55" y="959" width="989" height="91" stroke="black" fill="none" stroke-width="1.8" />
+<text x="71.00" y="991.81" font-size="22.00" font-weight="700" textLength="209.34" lengthAdjust="spacingAndGlyphs">starts　重复请求识别</text>
+<text x="71.00" y="1031.10" font-size="20.00" font-weight="400" textLength="596.17" lengthAdjust="spacingAndGlyphs">PK key  /  room → rooms.id  /  spec：请求签名，用于核对重试参数</text>
+<rect x="1112" y="176" width="437" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1127.00" y="210.52" font-size="24.00" font-weight="700" textLength="165.00" lengthAdjust="spacingAndGlyphs">jobs　任务快照</text>
+<polyline points="1112,227 1549,227" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1127.00" y="250.83" font-size="21.00" font-weight="400" textLength="290.14" lengthAdjust="spacingAndGlyphs">PK  id  TEXT；created, updated</text>
+<text x="1127.00" y="283.58" font-size="21.00" font-weight="400" textLength="241.91" lengthAdjust="spacingAndGlyphs">status  TEXT；token  TEXT</text>
+<text x="1127.00" y="316.33" font-size="21.00" font-weight="400" textLength="278.99" lengthAdjust="spacingAndGlyphs">lease  INTEGER  任务租约期限</text>
+<text x="1127.00" y="349.08" font-size="21.00" font-weight="400" textLength="313.11" lengthAdjust="spacingAndGlyphs">spec, state  TEXT  定义与执行状态</text>
+<rect x="1613" y="176" width="432" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1628.00" y="210.52" font-size="24.00" font-weight="700" textLength="190.41" lengthAdjust="spacingAndGlyphs">events　审计事件</text>
+<polyline points="1613,227 2045,227" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1628.00" y="250.83" font-size="21.00" font-weight="400" textLength="161.77" lengthAdjust="spacingAndGlyphs">PK  seq  INTEGER</text>
+<text x="1628.00" y="283.58" font-size="21.00" font-weight="400" textLength="194.33" lengthAdjust="spacingAndGlyphs">id  TEXT  对应 jobs.id</text>
+<text x="1628.00" y="316.33" font-size="21.00" font-weight="400" textLength="228.62" lengthAdjust="spacingAndGlyphs">at  INTEGER；kind  TEXT</text>
+<text x="1628.00" y="349.08" font-size="21.00" font-weight="400" textLength="203.03" lengthAdjust="spacingAndGlyphs">detail  TEXT  事件内容</text>
+<polyline points="1613,272 1549,272" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1549,272 1562.0,266.0 1562.0,278.0"/>
+<rect x="1112" y="464" width="437" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1127.00" y="498.52" font-size="24.00" font-weight="700" textLength="209.16" lengthAdjust="spacingAndGlyphs">daemon　后台实例</text>
+<polyline points="1112,515 1549,515" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1127.00" y="538.83" font-size="21.00" font-weight="400" textLength="241.42" lengthAdjust="spacingAndGlyphs">PK  id  INTEGER  单例记录</text>
+<text x="1127.00" y="571.58" font-size="21.00" font-weight="400" textLength="197.45" lengthAdjust="spacingAndGlyphs">pid  INTEGER  进程号</text>
+<text x="1127.00" y="604.33" font-size="21.00" font-weight="400" textLength="268.08" lengthAdjust="spacingAndGlyphs">until_ms  INTEGER  心跳期限</text>
+<text x="1127.00" y="637.08" font-size="21.00" font-weight="400" textLength="229.52" lengthAdjust="spacingAndGlyphs">stop  INTEGER  停止请求</text>
+<rect x="1613" y="464" width="432" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1628.00" y="498.52" font-size="24.00" font-weight="700" textLength="305.53" lengthAdjust="spacingAndGlyphs">daemon_runtime　运行版本</text>
+<polyline points="1613,515 2045,515" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1628.00" y="538.83" font-size="21.00" font-weight="400" textLength="241.42" lengthAdjust="spacingAndGlyphs">PK  id  INTEGER  单例记录</text>
+<text x="1628.00" y="571.58" font-size="21.00" font-weight="400" textLength="197.45" lengthAdjust="spacingAndGlyphs">pid  INTEGER  进程号</text>
+<text x="1628.00" y="604.33" font-size="21.00" font-weight="400" textLength="295.31" lengthAdjust="spacingAndGlyphs">manager, engine  程序与运行时</text>
+<text x="1628.00" y="637.08" font-size="21.00" font-weight="400" textLength="259.30" lengthAdjust="spacingAndGlyphs">source, version  来源与版本</text>
+<polyline points="1613,557 1549,557" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1549,557 1562.0,551.0 1562.0,563.0"/>
+<text x="1380.00" y="416.10" font-size="20.00" font-weight="400" textLength="400.00" lengthAdjust="spacingAndGlyphs">新实例登记前，触发器清空旧的运行版本记录</text>
+<rect x="1112" y="742" width="437" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1127.00" y="776.52" font-size="24.00" font-weight="700" textLength="268.50" lengthAdjust="spacingAndGlyphs">daemon_start　启动占位</text>
+<polyline points="1112,793 1549,793" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1127.00" y="816.83" font-size="21.00" font-weight="400" textLength="146.43" lengthAdjust="spacingAndGlyphs">PK  id  INTEGER</text>
+<text x="1127.00" y="849.58" font-size="21.00" font-weight="400" textLength="250.28" lengthAdjust="spacingAndGlyphs">nonce  TEXT  本次启动标识</text>
+<text x="1127.00" y="882.33" font-size="21.00" font-weight="400" textLength="283.50" lengthAdjust="spacingAndGlyphs">automatic  INTEGER  启动方式</text>
+<text x="1127.00" y="915.08" font-size="21.00" font-weight="400" textLength="268.08" lengthAdjust="spacingAndGlyphs">until_ms  INTEGER  占位期限</text>
+<rect x="1613" y="742" width="432" height="182" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1628.00" y="776.52" font-size="24.00" font-weight="700" textLength="288.56" lengthAdjust="spacingAndGlyphs">daemon_failure　启动失败</text>
+<polyline points="1613,793 2045,793" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1628.00" y="816.83" font-size="21.00" font-weight="400" textLength="146.43" lengthAdjust="spacingAndGlyphs">PK  id  INTEGER</text>
+<text x="1628.00" y="849.58" font-size="21.00" font-weight="400" textLength="195.81" lengthAdjust="spacingAndGlyphs">code  TEXT  失败类型</text>
+<text x="1628.00" y="882.33" font-size="21.00" font-weight="400" textLength="206.72" lengthAdjust="spacingAndGlyphs">at  INTEGER  记录时间</text>
+<text x="1628.00" y="915.08" font-size="21.00" font-weight="400" textLength="295.72" lengthAdjust="spacingAndGlyphs">retryAt  INTEGER  允许重试时间</text>
+<rect x="1112" y="959" width="933" height="91" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1128.00" y="991.81" font-size="22.00" font-weight="700" textLength="302.67" lengthAdjust="spacingAndGlyphs">daemon_policy　手动停机策略</text>
+<text x="1128.00" y="1031.10" font-size="20.00" font-weight="400" textLength="510.70" lengthAdjust="spacingAndGlyphs">PK id  /  stopped INTEGER：自动恢复时检查手动停机标记</text>
+<rect x="44" y="1111" width="2012" height="288" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="376,1111 376,1399" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="1091,1111 1091,1399" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1144.10" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">数据库操作</text>
+<text x="388.00" y="1144.10" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">配置或语句</text>
+<text x="1103.00" y="1144.10" font-size="20.00" font-weight="700" textLength="80.00" lengthAdjust="spacingAndGlyphs">作用范围</text>
+<polyline points="44,1163 2056,1163" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1199.60" font-size="20.00" font-weight="400" textLength="100.00" lengthAdjust="spacingAndGlyphs">连接初始化</text>
+<text x="388.00" y="1199.60" font-size="20.00" font-weight="400" textLength="449.06" lengthAdjust="spacingAndGlyphs">PRAGMA journal_mode=WAL；synchronous=FULL</text>
+<text x="1103.00" y="1199.60" font-size="20.00" font-weight="400" textLength="602.73" lengthAdjust="spacingAndGlyphs">同一数据目录下的多个 SQLite 连接共享状态；忙等待上限 5000 毫秒</text>
+<polyline points="44,1222 2056,1222" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1258.60" font-size="20.00" font-weight="400" textLength="80.00" lengthAdjust="spacingAndGlyphs">写入事务</text>
+<text x="388.00" y="1258.60" font-size="20.00" font-weight="400" textLength="380.62" lengthAdjust="spacingAndGlyphs">BEGIN IMMEDIATE；COMMIT / ROLLBACK</text>
+<text x="1103.00" y="1258.60" font-size="20.00" font-weight="400" textLength="580.00" lengthAdjust="spacingAndGlyphs">任务领取、状态变更和事件记录由事务协调；提交前重新核实租约</text>
+<polyline points="44,1281 2056,1281" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1317.60" font-size="20.00" font-weight="400" textLength="80.00" lengthAdjust="spacingAndGlyphs">恢复诊断</text>
+<text x="388.00" y="1317.60" font-size="20.00" font-weight="400" textLength="298.20" lengthAdjust="spacingAndGlyphs">BEGIN；读取进程登记和队列计数</text>
+<text x="1103.00" y="1317.60" font-size="20.00" font-weight="400" textLength="600.00" lengthAdjust="spacingAndGlyphs">在同一数据库快照中核对工作进程和任务，避免混用重启前后的状态</text>
+<polyline points="44,1340 2056,1340" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1376.60" font-size="20.00" font-weight="400" textLength="80.00" lengthAdjust="spacingAndGlyphs">离线迁移</text>
+<text x="388.00" y="1376.60" font-size="20.00" font-weight="400" textLength="359.92" lengthAdjust="spacingAndGlyphs">quick_check；VACUUM INTO；再次校验</text>
+<text x="1103.00" y="1376.60" font-size="20.00" font-weight="400" textLength="560.00" lengthAdjust="spacingAndGlyphs">复制到新文件，清理副本中的进程登记并切换为独立数据库文件</text>
+</svg>

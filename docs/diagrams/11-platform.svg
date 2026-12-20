@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>跨宿主协作与多模型执行</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="396.00" lengthAdjust="spacingAndGlyphs">跨宿主协作与多模型执行</text>
+<text x="1468.00" y="58.45" font-size="21.00" font-weight="400" textLength="588.00" lengthAdjust="spacingAndGlyphs">上半部：客户端管理成员　下半部：工作台后台调用已授权模型</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="135" width="440" height="169" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="169.52" font-size="24.00" font-weight="700" textLength="245.62" lengthAdjust="spacingAndGlyphs">主导者  manager_team</text>
+<polyline points="44,186 484,186" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="213.12" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">提供成员范围、任务与并发上限</text>
+<text x="59.00" y="252.46" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">工具客户端绑定主导者身份</text>
+<text x="59.00" y="291.79" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">成员票据不随调度动作传递</text>
+<rect x="570" y="135" width="443" height="169" stroke="black" fill="none" stroke-width="1.8" />
+<text x="585.00" y="169.52" font-size="24.00" font-weight="700" textLength="273.00" lengthAdjust="spacingAndGlyphs">宿主适配  host-adapter.ts</text>
+<polyline points="570,186 1013,186" fill="none" stroke="black" stroke-width="1.2" />
+<text x="585.00" y="213.12" font-size="21.00" font-weight="400" textLength="263.89" lengthAdjust="spacingAndGlyphs">models 返回模型与推理档位</text>
+<text x="585.00" y="252.46" font-size="21.00" font-weight="400" textLength="260.45" lengthAdjust="spacingAndGlyphs">dispatchOnce 请求一批动作</text>
+<text x="585.00" y="291.79" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">每批最多六项，不自动循环</text>
+<rect x="1100" y="135" width="437" height="169" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="169.52" font-size="24.00" font-weight="700" textLength="182.62" lengthAdjust="spacingAndGlyphs">任务池  swarm.ts</text>
+<polyline points="1100,186 1537,186" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="213.12" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">检查依赖、可用成员与任务租约</text>
+<text x="1115.00" y="252.46" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">按成员实际能力生成待执行动作</text>
+<text x="1115.00" y="291.79" font-size="21.00" font-weight="400" textLength="256.43" lengthAdjust="spacingAndGlyphs">以 actionId 关联分配和回执</text>
+<rect x="1628" y="135" width="428" height="169" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="169.52" font-size="24.00" font-weight="700" textLength="244.41" lengthAdjust="spacingAndGlyphs">成员接口  HostAdapter</text>
+<polyline points="1628,186 2056,186" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="213.12" font-size="21.00" font-weight="400" textLength="289.32" lengthAdjust="spacingAndGlyphs">create / resume / notify / close</text>
+<text x="1643.00" y="252.46" font-size="21.00" font-weight="400" textLength="189.00" lengthAdjust="spacingAndGlyphs">以宿主实际结果为准</text>
+<text x="1643.00" y="291.79" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">成员凭自己的票据领取任务</text>
+<polyline points="484,215 570,215" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="570,215 557.0,221.0 557.0,209.0"/>
+<text x="508.00" y="200.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">调用</text>
+<polyline points="1013,215 1100,215" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,215 1087.0,221.0 1087.0,209.0"/>
+<text x="1037.50" y="200.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">派单</text>
+<polyline points="1537,215 1628,215" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1628,215 1615.0,221.0 1615.0,209.0"/>
+<text x="1563.50" y="200.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">动作</text>
+<rect x="44" y="403" width="440" height="153" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="437.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">未确认的动作</text>
+<polyline points="44,454 484,454" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="478.45" font-size="21.00" font-weight="400" textLength="229.44" lengthAdjust="spacingAndGlyphs">宿主异常：保留 pending</text>
+<text x="59.00" y="512.46" font-size="21.00" font-weight="400" textLength="316.56" lengthAdjust="spacingAndGlyphs">批量确认失败：保留 unconfirmed</text>
+<text x="59.00" y="546.46" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">核实原动作，避免重复创建成员</text>
+<rect x="570" y="403" width="443" height="153" stroke="black" fill="none" stroke-width="1.8" />
+<text x="585.00" y="437.52" font-size="24.00" font-weight="700" textLength="255.94" lengthAdjust="spacingAndGlyphs">回执处理  dispatchOnce</text>
+<polyline points="570,454 1013,454" fill="none" stroke="black" stroke-width="1.2" />
+<text x="585.00" y="478.45" font-size="21.00" font-weight="400" textLength="242.48" lengthAdjust="spacingAndGlyphs">按动作 ID 汇总已确认结果</text>
+<text x="585.00" y="512.46" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">不使用申请值代替实际配置</text>
+<text x="585.00" y="546.46" font-size="21.00" font-weight="400" textLength="288.83" lengthAdjust="spacingAndGlyphs">将可确认的动作合并到一次 ack</text>
+<rect x="1100" y="403" width="437" height="153" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="437.52" font-size="24.00" font-weight="700" textLength="261.28" lengthAdjust="spacingAndGlyphs">工单事务  team-board.ts</text>
+<polyline points="1100,454 1537,454" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="478.45" font-size="21.00" font-weight="400" textLength="278.99" lengthAdjust="spacingAndGlyphs">核对成员 ID、实际模型和档位</text>
+<text x="1115.00" y="512.46" font-size="21.00" font-weight="400" textLength="249.70" lengthAdjust="spacingAndGlyphs">不匹配或未核实：标记 lost</text>
+<text x="1115.00" y="546.46" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">确认后按任务状态继续或回收</text>
+<rect x="1628" y="403" width="428" height="153" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="437.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">宿主执行结果</text>
+<polyline points="1628,454 2056,454" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="478.45" font-size="21.00" font-weight="400" textLength="271.85" lengthAdjust="spacingAndGlyphs">成功：成员 UUID 与实际配置</text>
+<text x="1643.00" y="512.46" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">失败：明确未执行及原因类别</text>
+<text x="1643.00" y="546.46" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">未知：不得发送虚构的失败回执</text>
+<polyline points="1842,304 1842,403" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1842,403 1836.0,390.0 1848.0,390.0"/>
+<text x="1857.00" y="360.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">执行结果</text>
+<polyline points="1628,477 1584,477 1584,354 791,354 791,403" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="791,403 785.0,390.0 797.0,390.0"/>
+<text x="1126.00" y="341.75" font-size="19.00" font-weight="400" textLength="114.00" lengthAdjust="spacingAndGlyphs">宿主实际回执</text>
+<polyline points="570,481 484,481" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="484,481 497.0,475.0 497.0,487.0"/>
+<text x="498.50" y="466.75" font-size="19.00" font-weight="400" textLength="57.00" lengthAdjust="spacingAndGlyphs">待核实</text>
+<polyline points="1013,481 1100,481" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,481 1087.0,487.0 1087.0,475.0"/>
+<text x="1042.32" y="466.75" font-size="19.00" font-weight="400" textLength="28.35" lengthAdjust="spacingAndGlyphs">ack</text>
+<polyline points="44,616 2056,616" fill="none" stroke="black" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="44.00" y="661.52" font-size="24.00" font-weight="700" textLength="456.00" lengthAdjust="spacingAndGlyphs">后台执行通道：不调用宿主的成员创建接口</text>
+<rect x="44" y="704" width="440" height="168" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="738.52" font-size="24.00" font-weight="700" textLength="299.16" lengthAdjust="spacingAndGlyphs">配置读取  provider-config.ts</text>
+<polyline points="44,755 484,755" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="781.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">模型地址、角色与凭据变量名</text>
+<text x="59.00" y="820.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">配置摘要绑定数据目录和进程</text>
+<text x="59.00" y="859.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">任务数据不能指定新服务地址</text>
+<rect x="570" y="704" width="443" height="168" stroke="black" fill="none" stroke-width="1.8" />
+<text x="585.00" y="738.52" font-size="24.00" font-weight="700" textLength="212.62" lengthAdjust="spacingAndGlyphs">角色路由  routing.ts</text>
+<polyline points="570,755 1013,755" fill="none" stroke="black" stroke-width="1.2" />
+<text x="585.00" y="781.96" font-size="21.00" font-weight="400" textLength="312.87" lengthAdjust="spacingAndGlyphs">lead / owner / developer / review</text>
+<text x="585.00" y="820.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">角色映射到已授权的唯一别名</text>
+<text x="585.00" y="859.96" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">已声明档位不足时停止派单</text>
+<rect x="1100" y="704" width="437" height="168" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="738.52" font-size="24.00" font-weight="700" textLength="206.72" lengthAdjust="spacingAndGlyphs">后台执行  engine.ts</text>
+<polyline points="1100,755 1537,755" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="781.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">读取允许进入角色快照的文件</text>
+<text x="1115.00" y="820.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">加入输出结构并核对输入预算</text>
+<text x="1115.00" y="859.96" font-size="21.00" font-weight="400" textLength="279.97" lengthAdjust="spacingAndGlyphs">预留额度，保存 dispatch 事件</text>
+<rect x="1628" y="704" width="428" height="168" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="738.52" font-size="24.00" font-weight="700" textLength="236.62" lengthAdjust="spacingAndGlyphs">传输适配  providers.ts</text>
+<polyline points="1628,755 2056,755" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="781.96" font-size="21.00" font-weight="400" textLength="282.84" lengthAdjust="spacingAndGlyphs">chat：Bearer，JSON 对象模式</text>
+<text x="1643.00" y="820.96" font-size="21.00" font-weight="400" textLength="301.88" lengthAdjust="spacingAndGlyphs">messages：密钥头，文本内容块</text>
+<text x="1643.00" y="859.96" font-size="21.00" font-weight="400" textLength="265.04" lengthAdjust="spacingAndGlyphs">非流式 POST，不跟随重定向</text>
+<polyline points="484,788 570,788" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="570,788 557.0,794.0 557.0,782.0"/>
+<text x="508.00" y="773.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">目录</text>
+<polyline points="1013,788 1100,788" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,788 1087.0,794.0 1087.0,782.0"/>
+<text x="1037.50" y="773.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">绑定</text>
+<polyline points="1537,788 1628,788" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1628,788 1615.0,794.0 1615.0,782.0"/>
+<text x="1563.50" y="773.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">请求</text>
+<rect x="1628" y="975" width="428" height="165" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="1009.52" font-size="24.00" font-weight="700" textLength="96.00" lengthAdjust="spacingAndGlyphs">响应检查</text>
+<polyline points="1628,1026 2056,1026" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="1052.45" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">状态码、大小、结束原因</text>
+<text x="1643.00" y="1090.45" font-size="21.00" font-weight="400" textLength="289.49" lengthAdjust="spacingAndGlyphs">检查单条内容和 JSON 字段类型</text>
+<text x="1643.00" y="1128.45" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">拒绝工具调用与实际模型不符</text>
+<rect x="1100" y="975" width="437" height="165" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="1009.52" font-size="24.00" font-weight="700" textLength="206.72" lengthAdjust="spacingAndGlyphs">结果登记  engine.ts</text>
+<polyline points="1100,1026 1537,1026" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="1052.45" font-size="21.00" font-weight="400" textLength="236.99" lengthAdjust="spacingAndGlyphs">按 instance 结算本次调用</text>
+<text x="1115.00" y="1090.45" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">记录结构摘要与模型匹配情况</text>
+<text x="1115.00" y="1128.45" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">有效结果进入本地业务验收</text>
+<rect x="570" y="975" width="443" height="165" stroke="black" fill="none" stroke-width="1.8" />
+<text x="585.00" y="1009.52" font-size="24.00" font-weight="700" textLength="193.78" lengthAdjust="spacingAndGlyphs">独立检查  verify.ts</text>
+<polyline points="570,1026 1013,1026" fill="none" stroke="black" stroke-width="1.2" />
+<text x="585.00" y="1052.45" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">在候选目录执行授权检查</text>
+<text x="585.00" y="1090.45" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">核对预期值并绑定候选版本</text>
+<text x="585.00" y="1128.45" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">复核通过后允许导出补丁</text>
+<rect x="44" y="975" width="440" height="165" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="1009.52" font-size="24.00" font-weight="700" textLength="226.22" lengthAdjust="spacingAndGlyphs">用量与估价  byModel</text>
+<polyline points="44,1026 484,1026" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="1052.45" font-size="21.00" font-weight="400" textLength="259.22" lengthAdjust="spacingAndGlyphs">按 provider 与模型别名分组</text>
+<text x="59.00" y="1090.45" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">区分调用耗时与实际用量</text>
+<text x="59.00" y="1128.45" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">价格或计量依据不足时不估价</text>
+<polyline points="1842,872 1842,975" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1842,975 1836.0,962.0 1848.0,962.0"/>
+<text x="1857.00" y="930.25" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">响应</text>
+<polyline points="1628,1050 1537,1050" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1537,1050 1550.0,1044.0 1550.0,1056.0"/>
+<text x="1563.50" y="1035.74" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">结果</text>
+<polyline points="1100,1050 1013,1050" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1013,1050 1026.0,1044.0 1026.0,1056.0"/>
+<text x="1037.50" y="1035.74" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">候选</text>
+<polyline points="1318,1140 1318,1200 263,1200 263,1140" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="263,1140 269.0,1153.0 257.0,1153.0"/>
+<text x="646.29" y="1186.74" font-size="19.00" font-weight="400" textLength="309.42" lengthAdjust="spacingAndGlyphs">派单记录与完成回执按 instance 关联</text>
+<rect x="44" y="1240" width="2012" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="410,1240 410,1398" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="1178,1240 1178,1398" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1271.10" font-size="20.00" font-weight="700" textLength="40.00" lengthAdjust="spacingAndGlyphs">边界</text>
+<text x="422.00" y="1271.10" font-size="20.00" font-weight="700" textLength="40.00" lengthAdjust="spacingAndGlyphs">输入</text>
+<text x="1190.00" y="1271.10" font-size="20.00" font-weight="700" textLength="40.00" lengthAdjust="spacingAndGlyphs">行为</text>
+<polyline points="44,1288 2056,1288" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1322.60" font-size="20.00" font-weight="400" textLength="156.88" lengthAdjust="spacingAndGlyphs">未配置 HTTP 服务</text>
+<text x="422.00" y="1322.60" font-size="20.00" font-weight="400" textLength="166.48" lengthAdjust="spacingAndGlyphs">默认 Codex 运行时</text>
+<text x="1190.00" y="1322.60" font-size="20.00" font-weight="400" textLength="516.88" lengthAdjust="spacingAndGlyphs">沿用原有模型发现和调用路径；不自动切换到 HTTP 服务。</text>
+<polyline points="44,1343 2056,1343" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1377.60" font-size="20.00" font-weight="400" textLength="176.88" lengthAdjust="spacingAndGlyphs">显式配置 HTTP 服务</text>
+<text x="422.00" y="1377.60" font-size="20.00" font-weight="400" textLength="320.00" lengthAdjust="spacingAndGlyphs">本机配置、服务凭据变量与角色快照</text>
+<text x="1190.00" y="1377.60" font-size="20.00" font-weight="400" textLength="540.00" lengthAdjust="spacingAndGlyphs">按配置隔离任务队列；协议或身份检查失败时不跨服务重发。</text>
+</svg>

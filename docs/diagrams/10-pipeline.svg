@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>本地验证管线与版本依赖图</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="432.00" lengthAdjust="spacingAndGlyphs">本地验证管线与版本依赖图</text>
+<text x="1348.97" y="58.45" font-size="21.00" font-weight="400" textLength="707.03" lengthAdjust="spacingAndGlyphs">pipeline.ts　箭头表示输入依赖或调用；表格列出各执行模式实际覆盖的范围</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="127" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="161.52" font-size="24.00" font-weight="700" textLength="168.00" lengthAdjust="spacingAndGlyphs">模板与公共输入</text>
+<polyline points="44,178 684,178" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="202.62" font-size="21.00" font-weight="400" textLength="295.89" lengthAdjust="spacingAndGlyphs">template 或 templateRef + 摘要</text>
+<text x="59.00" y="236.96" font-size="21.00" font-weight="400" textLength="334.77" lengthAdjust="spacingAndGlyphs">packageVersion、inputs、expected</text>
+<text x="59.00" y="271.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">登记全局资料层和命名阶段</text>
+<rect x="730" y="127" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="745.00" y="161.52" font-size="24.00" font-weight="700" textLength="216.00" lengthAdjust="spacingAndGlyphs">阶段输入与测试清单</text>
+<polyline points="730,178 1370,178" fill="none" stroke="black" stroke-width="1.2" />
+<text x="745.00" y="202.62" font-size="21.00" font-weight="400" textLength="291.62" lengthAdjust="spacingAndGlyphs">阶段 ID、inputs、tests、layers</text>
+<text x="745.00" y="236.96" font-size="21.00" font-weight="400" textLength="260.29" lengthAdjust="spacingAndGlyphs">after 仅引用前面定义的阶段</text>
+<text x="745.00" y="271.29" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">核对重复测试、文件范围及清单数量</text>
+<rect x="1416" y="127" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1431.00" y="161.52" font-size="24.00" font-weight="700" textLength="192.00" lengthAdjust="spacingAndGlyphs">资料分区与源文件</text>
+<polyline points="1416,178 2056,178" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1431.00" y="202.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">读取声明的文件并缓存本次内容</text>
+<text x="1431.00" y="236.96" font-size="21.00" font-weight="400" textLength="295.56" lengthAdjust="spacingAndGlyphs">计算文件摘要与各层的 layerKey</text>
+<text x="1431.00" y="271.29" font-size="21.00" font-weight="400" textLength="265.37" lengthAdjust="spacingAndGlyphs">读取不完整时返回 truncated</text>
+<rect x="44" y="392" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="426.52" font-size="24.00" font-weight="700" textLength="204.56" lengthAdjust="spacingAndGlyphs">公共版本  common</text>
+<polyline points="44,443 684,443" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="467.62" font-size="21.00" font-weight="400" textLength="232.56" lengthAdjust="spacingAndGlyphs">计划摘要 + 共享文件摘要</text>
+<text x="59.00" y="501.95" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">加入全局资料层的版本标识</text>
+<text x="59.00" y="536.29" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">公共输入变化会影响全部阶段</text>
+<rect x="730" y="392" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="745.00" y="426.52" font-size="24.00" font-weight="700" textLength="233.34" lengthAdjust="spacingAndGlyphs">阶段版本  versions[id]</text>
+<polyline points="730,443 1370,443" fill="none" stroke="black" stroke-width="1.2" />
+<text x="745.00" y="467.62" font-size="21.00" font-weight="400" textLength="345.11" lengthAdjust="spacingAndGlyphs">公共版本 + 阶段 ID + 测试和输入摘要</text>
+<text x="745.00" y="501.95" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">加入引用分区与直接上游的版本</text>
+<text x="745.00" y="536.29" font-size="21.00" font-weight="400" textLength="265.78" lengthAdjust="spacingAndGlyphs">上游变化沿 after 传递到下游</text>
+<rect x="1416" y="392" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1431.00" y="426.52" font-size="24.00" font-weight="700" textLength="244.12" lengthAdjust="spacingAndGlyphs">选取执行范围  affected</text>
+<polyline points="1416,443 2056,443" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1431.00" y="467.62" font-size="21.00" font-weight="400" textLength="327.14" lengthAdjust="spacingAndGlyphs">对比上次完整通过的 since.versions</text>
+<text x="1431.00" y="501.95" font-size="21.00" font-weight="400" textLength="259.05" lengthAdjust="spacingAndGlyphs">impact 只选择受影响的阶段</text>
+<text x="1431.00" y="536.29" font-size="21.00" font-weight="400" textLength="287.60" lengthAdjust="spacingAndGlyphs">full 保留模板中声明的完整清单</text>
+<polyline points="364,281 364,392" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="364,392 358.0,379.0 370.0,379.0"/>
+<text x="379.00" y="343.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">公共输入</text>
+<polyline points="1050,281 1050,392" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050,392 1044.0,379.0 1056.0,379.0"/>
+<text x="1065.00" y="343.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">阶段定义</text>
+<polyline points="1736,281 1736,336 1275,336 1275,392" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1275,392 1269.0,379.0 1281.0,379.0"/>
+<text x="1443.50" y="318.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">文件和分区版本</text>
+<polyline points="684,469 730,469" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="730,469 717.0,475.0 717.0,463.0"/>
+<polyline points="1370,469 1416,469" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1416,469 1403.0,475.0 1403.0,463.0"/>
+<rect x="44" y="668" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="702.52" font-size="24.00" font-weight="700" textLength="170.34" lengthAdjust="spacingAndGlyphs">验证结果  result</text>
+<polyline points="44,719 684,719" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="743.62" font-size="21.00" font-weight="400" textLength="269.47" lengthAdjust="spacingAndGlyphs">stages：已执行的阶段及计数</text>
+<text x="59.00" y="777.96" font-size="21.00" font-weight="400" textLength="346.58" lengthAdjust="spacingAndGlyphs">blocked：被未通过的上游阻断的阶段</text>
+<text x="59.00" y="812.29" font-size="21.00" font-weight="400" textLength="420.08" lengthAdjust="spacingAndGlyphs">remaining / omitted：未处理或未选取的阶段</text>
+<rect x="730" y="668" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="745.00" y="702.52" font-size="24.00" font-weight="700" textLength="259.03" lengthAdjust="spacingAndGlyphs">单阶段测试  batch.verify</text>
+<polyline points="730,719 1370,719" fill="none" stroke="black" stroke-width="1.2" />
+<text x="745.00" y="743.62" font-size="21.00" font-weight="400" textLength="323.04" lengthAdjust="spacingAndGlyphs">以 node --test 运行明确指定的测试</text>
+<text x="745.00" y="777.96" font-size="21.00" font-weight="400" textLength="378.00" lengthAdjust="spacingAndGlyphs">汇总通过、失败、取消、跳过和待办数量</text>
+<text x="745.00" y="812.29" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">运行后再次检查全部锁定输入</text>
+<rect x="1416" y="668" width="640" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1431.00" y="702.52" font-size="24.00" font-weight="700" textLength="239.25" lengthAdjust="spacingAndGlyphs">执行前检查  pin / valid</text>
+<polyline points="1416,719 2056,719" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1431.00" y="743.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">检查预检锁、项目目录和输入摘要</text>
+<text x="1431.00" y="777.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">按模板声明顺序执行选中的阶段</text>
+<text x="1431.00" y="812.29" font-size="21.00" font-weight="400" textLength="345.43" lengthAdjust="spacingAndGlyphs">发行 gate 先运行副本升级与还原演练</text>
+<polyline points="1736,546 1736,668" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1736,668 1730.0,655.0 1742.0,655.0"/>
+<text x="1751.00" y="613.75" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">选中的阶段</text>
+<polyline points="1416,748 1370,748" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1370,748 1383.0,742.0 1383.0,754.0"/>
+<polyline points="730,748 684,748" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="684,748 697.0,742.0 697.0,754.0"/>
+<polyline points="1050,546 1050,611 1516,611 1516,668" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1516,668 1510.0,655.0 1522.0,655.0"/>
+<text x="1224.50" y="594.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">完整计划版本锁</text>
+<rect x="44" y="880" width="2012" height="486" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="331,880 331,1366" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="924,880 924,1366" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="913.10" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">模式或策略</text>
+<text x="343.00" y="913.10" font-size="20.00" font-weight="700" textLength="80.00" lengthAdjust="spacingAndGlyphs">所需输入</text>
+<text x="936.00" y="913.10" font-size="20.00" font-weight="700" textLength="140.00" lengthAdjust="spacingAndGlyphs">输出与停止条件</text>
+<polyline points="44,932 2056,932" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="970.10" font-size="20.00" font-weight="400" textLength="70.78" lengthAdjust="spacingAndGlyphs">preview</text>
+<text x="343.00" y="970.10" font-size="20.00" font-weight="400" textLength="120.00" lengthAdjust="spacingAndGlyphs">模板和源文件</text>
+<text x="936.00" y="970.10" font-size="20.00" font-weight="400" textLength="493.91" lengthAdjust="spacingAndGlyphs">返回 pin、分区与受影响阶段；在执行测试前核实输入。</text>
+<polyline points="44,994 2056,994" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1032.10" font-size="20.00" font-weight="400" textLength="28.67" lengthAdjust="spacingAndGlyphs">full</text>
+<text x="343.00" y="1032.10" font-size="20.00" font-weight="400" textLength="120.00" lengthAdjust="spacingAndGlyphs">完整阶段清单</text>
+<text x="936.00" y="1032.10" font-size="20.00" font-weight="400" textLength="540.16" lengthAdjust="spacingAndGlyphs">全部阶段通过才生成 baseline，包含计划和每个阶段的版本。</text>
+<polyline points="44,1056 2056,1056" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1094.10" font-size="20.00" font-weight="400" textLength="61.48" lengthAdjust="spacingAndGlyphs">impact</text>
+<text x="343.00" y="1094.10" font-size="20.00" font-weight="400" textLength="200.00" lengthAdjust="spacingAndGlyphs">带历史基线的阶段版本</text>
+<text x="936.00" y="1094.10" font-size="20.00" font-weight="400" textLength="500.00" lengthAdjust="spacingAndGlyphs">只执行变化范围；按结果区分部分执行、无变化和失败。</text>
+<polyline points="44,1118 2056,1118" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1156.10" font-size="20.00" font-weight="400" textLength="79.53" lengthAdjust="spacingAndGlyphs">rehearse</text>
+<text x="343.00" y="1156.10" font-size="20.00" font-weight="400" textLength="294.84" lengthAdjust="spacingAndGlyphs">发行模板、独立的 prior 基线目录</text>
+<text x="936.00" y="1156.10" font-size="20.00" font-weight="400" textLength="460.00" lengthAdjust="spacingAndGlyphs">在临时副本验证升级与还原，比较基线和候选摘要。</text>
+<polyline points="44,1180 2056,1180" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1218.10" font-size="20.00" font-weight="400" textLength="38.52" lengthAdjust="spacingAndGlyphs">gate</text>
+<text x="343.00" y="1218.10" font-size="20.00" font-weight="400" textLength="233.05" lengthAdjust="spacingAndGlyphs">核准模板引用、pin、prior</text>
+<text x="936.00" y="1218.10" font-size="20.00" font-weight="400" textLength="440.00" lengthAdjust="spacingAndGlyphs">完成还原演练后再次核对输入，再执行完整测试。</text>
+<polyline points="44,1242 2056,1242" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1280.10" font-size="20.00" font-weight="400" textLength="114.61" lengthAdjust="spacingAndGlyphs">independent</text>
+<text x="343.00" y="1280.10" font-size="20.00" font-weight="400" textLength="301.80" lengthAdjust="spacingAndGlyphs">非发行 full；各阶段显式声明 after</text>
+<text x="936.00" y="1280.10" font-size="20.00" font-weight="400" textLength="555.31" lengthAdjust="spacingAndGlyphs">独立分支可继续收集失败项，依赖失败项的下游写入 blocked。</text>
+<polyline points="44,1304 2056,1304" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1342.10" font-size="20.00" font-weight="400" textLength="80.00" lengthAdjust="spacingAndGlyphs">强制停止</text>
+<text x="343.00" y="1342.10" font-size="20.00" font-weight="400" textLength="360.00" lengthAdjust="spacingAndGlyphs">输入变化、取消、执行器异常或计数缺失</text>
+<text x="936.00" y="1342.10" font-size="20.00" font-weight="400" textLength="600.00" lengthAdjust="spacingAndGlyphs">立即停止，返回已经执行的结果和剩余阶段；本轮不生成成功基线。</text>
+</svg>

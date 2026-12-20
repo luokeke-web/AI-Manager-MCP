@@ -1,0 +1,17 @@
+{
+  "name": "private-ai-manager",
+  "version": "13.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "check": "node aim.mjs check",
+    "start": "node src/cli.ts start",
+    "status": "node src/cli.ts list"
+  },
+  "dependencies": {
+    "tiktoken": "1.0.22"
+  }
+}

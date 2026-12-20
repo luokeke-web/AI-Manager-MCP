@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>上下文分区、计数缓存与用量统计</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="540.00" lengthAdjust="spacingAndGlyphs">上下文分区、计数缓存与用量统计</text>
+<text x="1258.00" y="58.45" font-size="21.00" font-weight="400" textLength="798.00" lengthAdjust="spacingAndGlyphs">三列是独立的数据路径。左侧复用文件片段，中间复用本地计数，右侧读取模型用量。</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="119" width="640" height="906" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="60.00" y="150.46" font-size="21.00" font-weight="700" textLength="364.30" lengthAdjust="spacingAndGlyphs">源码分区  source-core.mjs / sections.ts</text>
+<rect x="64" y="178" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="79.00" y="212.52" font-size="24.00" font-weight="700" textLength="275.72" lengthAdjust="spacingAndGlyphs">分区定义  inspectSections</text>
+<polyline points="64,229 664,229" fill="none" stroke="black" stroke-width="1.2" />
+<text x="79.00" y="253.62" font-size="21.00" font-weight="400" textLength="360.45" lengthAdjust="spacingAndGlyphs">项目路径、分区 ID 和源码查询 queries</text>
+<text x="79.00" y="287.95" font-size="21.00" font-weight="400" textLength="442.89" lengthAdjust="spacingAndGlyphs">dependsOn 指定前置分区，maxBytes 限制输出</text>
+<text x="79.00" y="322.29" font-size="21.00" font-weight="400" textLength="303.43" lengthAdjust="spacingAndGlyphs">每个分区可以带上次读取的 ifKey</text>
+<polyline points="303,332 303,402" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="303,402 297.0,389.0 309.0,389.0"/>
+<text x="318.00" y="373.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">读取范围</text>
+<rect x="64" y="402" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="79.00" y="436.52" font-size="24.00" font-weight="700" textLength="233.91" lengthAdjust="spacingAndGlyphs">文件读取  inspectFiles</text>
+<polyline points="64,453 664,453" fill="none" stroke="black" stroke-width="1.2" />
+<text x="79.00" y="477.62" font-size="21.00" font-weight="400" textLength="344.37" lengthAdjust="spacingAndGlyphs">readSource 校验路径并读取本地文本</text>
+<text x="79.00" y="511.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">按行号、查找条件与范围生成片段</text>
+<text x="79.00" y="546.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">保留来源路径和是否截断的状态</text>
+<polyline points="303,556 303,626" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="303,626 297.0,613.0 309.0,613.0"/>
+<text x="318.00" y="597.75" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">片段与依赖</text>
+<rect x="64" y="626" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="79.00" y="660.52" font-size="24.00" font-weight="700" textLength="145.03" lengthAdjust="spacingAndGlyphs">版本标识  key</text>
+<polyline points="64,677 664,677" fill="none" stroke="black" stroke-width="1.2" />
+<text x="79.00" y="701.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">组合查询、项目、片段和上游版本</text>
+<text x="79.00" y="735.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">输入或依赖变化时重新计算标识</text>
+<text x="79.00" y="770.29" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">截断导致资料不完整时返回空标识</text>
+<polyline points="303,780 303,850" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="303,850 297.0,837.0 309.0,837.0"/>
+<text x="318.00" y="821.75" font-size="19.00" font-weight="400" textLength="114.00" lengthAdjust="spacingAndGlyphs">比较上次标识</text>
+<rect x="64" y="850" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="79.00" y="884.52" font-size="24.00" font-weight="700" textLength="254.62" lengthAdjust="spacingAndGlyphs">差量返回  ifKey / known</text>
+<polyline points="64,901 664,901" fill="none" stroke="black" stroke-width="1.2" />
+<text x="79.00" y="925.62" font-size="21.00" font-weight="400" textLength="315.82" lengthAdjust="spacingAndGlyphs">命中：返回 id 和 unchanged=true</text>
+<text x="79.00" y="959.96" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">未命中：返回分区正文与新的版本标识</text>
+<text x="79.00" y="994.29" font-size="21.00" font-weight="400" textLength="242.48" lengthAdjust="spacingAndGlyphs">调用端按 ID 合并新旧内容</text>
+<rect x="730" y="119" width="640" height="906" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="746.00" y="150.46" font-size="21.00" font-weight="700" textLength="273.00" lengthAdjust="spacingAndGlyphs">本地 Token 计数  tokenizer.ts</text>
+<rect x="750" y="178" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="765.00" y="212.52" font-size="24.00" font-weight="700" textLength="246.19" lengthAdjust="spacingAndGlyphs">计数入口  countTokens</text>
+<polyline points="750,229 1350,229" fill="none" stroke="black" stroke-width="1.2" />
+<text x="765.00" y="253.62" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">根据传入模型和文本集合确定计数范围</text>
+<text x="765.00" y="287.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">相同文本先去重，保留原输入位置</text>
+<text x="765.00" y="322.29" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">对文本计算摘要用于查找历史计数</text>
+<polyline points="989,332 989,402" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="989,402 983.0,389.0 995.0,389.0"/>
+<text x="1004.00" y="373.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">查询摘要</text>
+<rect x="750" y="402" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="765.00" y="436.52" font-size="24.00" font-weight="700" textLength="194.25" lengthAdjust="spacingAndGlyphs">内存记录  receipts</text>
+<polyline points="750,453 1350,453" fill="none" stroke="black" stroke-width="1.2" />
+<text x="765.00" y="477.62" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">按模型、编码和线程生命周期区分记录</text>
+<text x="765.00" y="511.95" font-size="21.00" font-weight="400" textLength="307.54" lengthAdjust="spacingAndGlyphs">sizes 保存文本摘要与 Token 数量</text>
+<text x="765.00" y="546.29" font-size="21.00" font-weight="400" textLength="360.69" lengthAdjust="spacingAndGlyphs">最多 512 条，达到上限时移除最早记录</text>
+<polyline points="989,556 989,626" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="989,626 983.0,613.0 995.0,613.0"/>
+<text x="1004.00" y="597.75" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">未命中部分</text>
+<rect x="750" y="626" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="765.00" y="660.52" font-size="24.00" font-weight="700" textLength="297.84" lengthAdjust="spacingAndGlyphs">计算线程  token-worker.mjs</text>
+<polyline points="750,677 1350,677" fill="none" stroke="black" stroke-width="1.2" />
+<text x="765.00" y="701.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">只向线程发送本轮缺少计数的文本</text>
+<text x="765.00" y="735.96" font-size="21.00" font-weight="400" textLength="354.79" lengthAdjust="spacingAndGlyphs">tiktoken 读取对应编码，返回各段数量</text>
+<text x="765.00" y="770.29" font-size="21.00" font-weight="400" textLength="267.26" lengthAdjust="spacingAndGlyphs">单次线程等待上限 2500 毫秒</text>
+<polyline points="989,780 989,850" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="989,850 983.0,837.0 995.0,837.0"/>
+<text x="1004.00" y="821.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">编码与各段计数</text>
+<rect x="750" y="850" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="765.00" y="884.52" font-size="24.00" font-weight="700" textLength="216.00" lengthAdjust="spacingAndGlyphs">计数回填与资源释放</text>
+<polyline points="750,901 1350,901" fill="none" stroke="black" stroke-width="1.2" />
+<text x="765.00" y="925.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">还原重复文本的计数和原始顺序</text>
+<text x="765.00" y="959.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">记录编码、映射情况和回退原因</text>
+<text x="765.00" y="994.29" font-size="21.00" font-weight="400" textLength="360.69" lengthAdjust="spacingAndGlyphs">后台空闲达到 120 秒时可释放计数线程</text>
+<rect x="1416" y="119" width="640" height="906" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="1432.00" y="150.46" font-size="21.00" font-weight="700" textLength="302.94" lengthAdjust="spacingAndGlyphs">请求与时间统计  performance.ts</text>
+<rect x="1436" y="178" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1451.00" y="212.52" font-size="24.00" font-weight="700" textLength="304.78" lengthAdjust="spacingAndGlyphs">本地会话读取  local-meter.ts</text>
+<polyline points="1436,229 2036,229" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1451.00" y="253.62" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">按当前会话定位日志文件</text>
+<text x="1451.00" y="287.95" font-size="21.00" font-weight="400" textLength="260.20" lengthAdjust="spacingAndGlyphs">perf rounds 读取末尾 2 MiB</text>
+<text x="1451.00" y="322.29" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">在可用范围内定位上一完整轮</text>
+<polyline points="1675,332 1675,402" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1675,402 1669.0,389.0 1681.0,389.0"/>
+<text x="1690.00" y="373.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">日志事件</text>
+<rect x="1436" y="402" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1451.00" y="436.52" font-size="24.00" font-weight="700" textLength="295.59" lengthAdjust="spacingAndGlyphs">事件匹配  flow.ts / timing.ts</text>
+<polyline points="1436,453 2036,453" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1451.00" y="477.62" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">匹配请求、用量、工具调用和返回事件</text>
+<text x="1451.00" y="511.95" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">区分单独调用窗口与重叠窗口</text>
+<text x="1451.00" y="546.29" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">保留缺测状态，避免以零代替缺失观测</text>
+<polyline points="1675,556 1675,626" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1675,626 1669.0,613.0 1681.0,613.0"/>
+<text x="1690.00" y="597.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">配对结果</text>
+<rect x="1436" y="626" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1451.00" y="660.52" font-size="24.00" font-weight="700" textLength="222.66" lengthAdjust="spacingAndGlyphs">统计维度  FlowMeter</text>
+<polyline points="1436,677 2036,677" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1451.00" y="701.62" font-size="21.00" font-weight="400" textLength="442.80" lengthAdjust="spacingAndGlyphs">requests 记录模型请求，tools.rounds 记录窗口</text>
+<text x="1451.00" y="735.96" font-size="21.00" font-weight="400" textLength="373.65" lengthAdjust="spacingAndGlyphs">cacheObservations 按缓存命中情况分组</text>
+<text x="1451.00" y="770.29" font-size="21.00" font-weight="400" textLength="316.72" lengthAdjust="spacingAndGlyphs">firstTokenMs 对应整轮首响应时间</text>
+<polyline points="1675,780 1675,850" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1675,850 1669.0,837.0 1681.0,837.0"/>
+<text x="1690.00" y="821.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">分组统计</text>
+<rect x="1436" y="850" width="600" height="154" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1451.00" y="884.52" font-size="24.00" font-weight="700" textLength="298.69" lengthAdjust="spacingAndGlyphs">汇总输出  localPerformance</text>
+<polyline points="1436,901 2036,901" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1451.00" y="925.62" font-size="21.00" font-weight="400" textLength="409.75" lengthAdjust="spacingAndGlyphs">clientHeadersMs：本地步骤到响应头的间隔</text>
+<text x="1451.00" y="959.96" font-size="21.00" font-weight="400" textLength="386.04" lengthAdjust="spacingAndGlyphs">providerMs 和 billedCost 取决于上游证据</text>
+<text x="1451.00" y="994.29" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">缺少配对事件时只返回能确认的统计项</text>
+<rect x="44" y="1054" width="2012" height="305" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="429,1054 429,1359" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="1172,1054 1172,1359" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1089.10" font-size="20.00" font-weight="700" textLength="40.00" lengthAdjust="spacingAndGlyphs">对象</text>
+<text x="441.00" y="1089.10" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">复用的内容</text>
+<text x="1184.00" y="1089.10" font-size="20.00" font-weight="700" textLength="240.00" lengthAdjust="spacingAndGlyphs">重新计算或重新读取的条件</text>
+<polyline points="44,1110 2056,1110" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1158.60" font-size="20.00" font-weight="400" textLength="80.00" lengthAdjust="spacingAndGlyphs">源码分区</text>
+<text x="441.00" y="1158.60" font-size="20.00" font-weight="400" textLength="300.00" lengthAdjust="spacingAndGlyphs">上次返回的完整正文，调用端保存</text>
+<text x="1184.00" y="1158.60" font-size="20.00" font-weight="400" textLength="420.00" lengthAdjust="spacingAndGlyphs">查询、完整文件摘要、分区范围或上游版本改变</text>
+<polyline points="44,1193 2056,1193" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1241.60" font-size="20.00" font-weight="400" textLength="120.00" lengthAdjust="spacingAndGlyphs">计数工作线程</text>
+<text x="441.00" y="1241.60" font-size="20.00" font-weight="400" textLength="360.00" lengthAdjust="spacingAndGlyphs">同一模型与编码下，已计算过的文本长度</text>
+<text x="1184.00" y="1241.60" font-size="20.00" font-weight="400" textLength="460.00" lengthAdjust="spacingAndGlyphs">更换模型、释放线程、摘要未命中或计数记录被淘汰</text>
+<polyline points="44,1276 2056,1276" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1324.60" font-size="20.00" font-weight="400" textLength="200.00" lengthAdjust="spacingAndGlyphs">模型服务商的输入缓存</text>
+<text x="441.00" y="1324.60" font-size="20.00" font-weight="400" textLength="352.19" lengthAdjust="spacingAndGlyphs">会话记录中报告的 cached_input_tokens</text>
+<text x="1184.00" y="1324.60" font-size="20.00" font-weight="400" textLength="480.00" lengthAdjust="spacingAndGlyphs">由服务商决定缓存命中；本地工具只读取返回的统计值</text>
+</svg>

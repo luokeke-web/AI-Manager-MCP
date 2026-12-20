@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>工单版本、证据与验收逻辑</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="432.00" lengthAdjust="spacingAndGlyphs">工单版本、证据与验收逻辑</text>
+<text x="1423.62" y="58.45" font-size="21.00" font-weight="400" textLength="632.38" lengthAdjust="spacingAndGlyphs">quality.ts　左侧是验收依据，中间是判断模块，右侧是未通过的原因</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="130" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="164.52" font-size="24.00" font-weight="700" textLength="216.00" lengthAdjust="spacingAndGlyphs">用户要求和历史更正</text>
+<polyline points="44,181 626,181" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="207.29" font-size="21.00" font-weight="400" textLength="357.74" lengthAdjust="spacingAndGlyphs">wish、criteria、baseline、corrections</text>
+<text x="59.00" y="244.96" font-size="21.00" font-weight="400" textLength="311.88" lengthAdjust="spacingAndGlyphs">目标 W、标准 C、基线 B、更正 U</text>
+<text x="59.00" y="282.62" font-size="21.00" font-weight="400" textLength="352.57" lengthAdjust="spacingAndGlyphs">保留项 preserve 与明确预期 expected</text>
+<rect x="759" y="130" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="774.00" y="164.52" font-size="24.00" font-weight="700" textLength="266.25" lengthAdjust="spacingAndGlyphs">验收要求  contract / plan</text>
+<polyline points="759,181 1341,181" fill="none" stroke="black" stroke-width="1.2" />
+<text x="774.00" y="207.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">登记目标、成果范围和初始版本</text>
+<text x="774.00" y="244.96" font-size="21.00" font-weight="400" textLength="365.78" lengthAdjust="spacingAndGlyphs">appendCorrection 保留旧版并追加更正</text>
+<text x="774.00" y="282.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">通用单更正后重新确认执行范围</text>
+<rect x="1474" y="130" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1489.00" y="164.52" font-size="24.00" font-weight="700" textLength="168.00" lengthAdjust="spacingAndGlyphs">执行前提未满足</text>
+<polyline points="1474,181 2056,181" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1489.00" y="207.29" font-size="21.00" font-weight="400" textLength="325.58" lengthAdjust="spacingAndGlyphs">blocked：暂停或等待重新确认范围</text>
+<text x="1489.00" y="244.96" font-size="21.00" font-weight="400" textLength="331.73" lengthAdjust="spacingAndGlyphs">context_incomplete：质量档案缺失</text>
+<text x="1489.00" y="282.62" font-size="21.00" font-weight="400" textLength="329.93" lengthAdjust="spacingAndGlyphs">source_conflict：材料冲突尚未裁决</text>
+<polyline points="626,211 759,211" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="759,211 746.0,217.0 746.0,205.0"/>
+<text x="673.50" y="196.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">登记</text>
+<polyline points="1341,211 1474,211" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1474,211 1461.0,217.0 1461.0,205.0"/>
+<text x="1379.00" y="196.75" font-size="19.00" font-weight="400" textLength="57.00" lengthAdjust="spacingAndGlyphs">未满足</text>
+<polyline points="1050,294 1050,387" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050,387 1044.0,374.0 1056.0,374.0"/>
+<text x="1065.00" y="347.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">要求版本</text>
+<rect x="44" y="387" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="421.52" font-size="24.00" font-weight="700" textLength="168.00" lengthAdjust="spacingAndGlyphs">当前文件与成果</text>
+<polyline points="44,438 626,438" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="464.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">交付文件及公共检查引用的文件</text>
+<text x="59.00" y="501.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">原始文件摘要、当前版本与保留项</text>
+<text x="59.00" y="539.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">通用单另含内联成果及计算规则</text>
+<rect x="759" y="387" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="774.00" y="421.52" font-size="24.00" font-weight="700" textLength="287.16" lengthAdjust="spacingAndGlyphs">版本计算  inspect / current</text>
+<polyline points="759,438 1341,438" fill="none" stroke="black" stroke-width="1.2" />
+<text x="774.00" y="464.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">读取文件并比较原始内容与预期</text>
+<text x="774.00" y="501.95" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">合并要求摘要、文件快照和成果摘要</text>
+<text x="774.00" y="539.62" font-size="21.00" font-weight="400" textLength="227.06" lengthAdjust="spacingAndGlyphs">生成本次验收的 revision</text>
+<rect x="1474" y="387" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1489.00" y="421.52" font-size="24.00" font-weight="700" textLength="192.00" lengthAdjust="spacingAndGlyphs">版本或内容有差异</text>
+<polyline points="1474,438 2056,438" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1489.00" y="464.29" font-size="21.00" font-weight="400" textLength="375.46" lengthAdjust="spacingAndGlyphs">missing_coverage：缺文件或预期未命中</text>
+<text x="1489.00" y="501.95" font-size="21.00" font-weight="400" textLength="381.77" lengthAdjust="spacingAndGlyphs">quality_regression：必须保留的内容减少</text>
+<text x="1489.00" y="539.62" font-size="21.00" font-weight="400" textLength="317.46" lengthAdjust="spacingAndGlyphs">stale：当前版本与原验收版本不符</text>
+<polyline points="626,468 759,468" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="759,468 746.0,474.0 746.0,462.0"/>
+<text x="673.50" y="453.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">核对</text>
+<polyline points="1341,468 1474,468" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1474,468 1461.0,474.0 1461.0,462.0"/>
+<text x="1379.00" y="453.75" font-size="19.00" font-weight="400" textLength="57.00" lengthAdjust="spacingAndGlyphs">未满足</text>
+<polyline points="1050,551 1050,644" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050,644 1044.0,631.0 1056.0,631.0"/>
+<text x="1065.00" y="604.25" font-size="19.00" font-weight="400" textLength="67.46" lengthAdjust="spacingAndGlyphs">revision</text>
+<rect x="44" y="644" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="678.52" font-size="24.00" font-weight="700" textLength="194.53" lengthAdjust="spacingAndGlyphs">分项证据  findings</text>
+<polyline points="44,695 626,695" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="721.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">每条证据对应一个目标编号</text>
+<text x="59.00" y="758.96" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">文件引文、实测结果、证据与反例</text>
+<text x="59.00" y="796.62" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">通用单包含支持关系和场景试用结果</text>
+<rect x="759" y="644" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="774.00" y="678.52" font-size="24.00" font-weight="700" textLength="177.66" lengthAdjust="spacingAndGlyphs">记录证据  assess</text>
+<polyline points="759,695 1341,695" fill="none" stroke="black" stroke-width="1.2" />
+<text x="774.00" y="721.29" font-size="21.00" font-weight="400" textLength="311.06" lengthAdjust="spacingAndGlyphs">核对成员身份和提交时的 revision</text>
+<text x="774.00" y="758.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">检查引文能否在对应成果中找到</text>
+<text x="774.00" y="796.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">保存验收人、本版证据与历史记录</text>
+<rect x="1474" y="644" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1489.00" y="678.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">证据需要补充</text>
+<polyline points="1474,695 2056,695" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1489.00" y="721.29" font-size="21.00" font-weight="400" textLength="386.12" lengthAdjust="spacingAndGlyphs">insufficient_evidence：缺目标或检查记录</text>
+<text x="1489.00" y="758.96" font-size="21.00" font-weight="400" textLength="341.50" lengthAdjust="spacingAndGlyphs">needs_rework：检查失败或结果不符</text>
+<text x="1489.00" y="796.62" font-size="21.00" font-weight="400" textLength="317.95" lengthAdjust="spacingAndGlyphs">semantic_pending：结论仍有疑问</text>
+<polyline points="626,725 759,725" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="759,725 746.0,731.0 746.0,719.0"/>
+<text x="673.50" y="710.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">提交</text>
+<polyline points="1341,725 1474,725" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1474,725 1461.0,731.0 1461.0,719.0"/>
+<text x="1379.00" y="710.75" font-size="19.00" font-weight="400" textLength="57.00" lengthAdjust="spacingAndGlyphs">未满足</text>
+<polyline points="1050,808 1050,901" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050,901 1044.0,888.0 1056.0,888.0"/>
+<text x="1065.00" y="861.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">有效证据</text>
+<rect x="44" y="901" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="935.52" font-size="24.00" font-weight="700" textLength="168.00" lengthAdjust="spacingAndGlyphs">复核与检查记录</text>
+<polyline points="44,952 626,952" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="978.29" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">公共检查需要有相应通过记录</text>
+<text x="59.00" y="1015.96" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">独立复核需要对应成员的本版证据</text>
+<text x="59.00" y="1053.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">定量结论关联复算依据或独立复核</text>
+<rect x="759" y="901" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="774.00" y="935.52" font-size="24.00" font-weight="700" textLength="154.78" lengthAdjust="spacingAndGlyphs">综合判断  gate</text>
+<polyline points="759,952 1341,952" fill="none" stroke="black" stroke-width="1.2" />
+<text x="774.00" y="978.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">只取当前版本仍有效的证据</text>
+<text x="774.00" y="1015.96" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">核对目标覆盖、独立性和复算结果</text>
+<text x="774.00" y="1053.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">生成验收状态及尚未解决的项目</text>
+<rect x="1474" y="901" width="582" height="164" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1489.00" y="935.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">需要其他核验</text>
+<polyline points="1474,952 2056,952" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1489.00" y="978.29" font-size="21.00" font-weight="400" textLength="342.64" lengthAdjust="spacingAndGlyphs">verification_required：定量依据不足</text>
+<text x="1489.00" y="1015.96" font-size="21.00" font-weight="400" textLength="320.25" lengthAdjust="spacingAndGlyphs">review_required：需要非作者复核</text>
+<text x="1489.00" y="1053.62" font-size="21.00" font-weight="400" textLength="400.48" lengthAdjust="spacingAndGlyphs">knowledge_changed：绑定的资料版本改变</text>
+<polyline points="626,982 759,982" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="759,982 746.0,988.0 746.0,976.0"/>
+<text x="673.50" y="967.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">复核</text>
+<polyline points="1341,982 1474,982" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1474,982 1461.0,988.0 1461.0,976.0"/>
+<text x="1379.00" y="967.75" font-size="19.00" font-weight="400" textLength="57.00" lengthAdjust="spacingAndGlyphs">未满足</text>
+<polyline points="1050,1065 1050,1158" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050,1158 1044.0,1145.0 1056.0,1145.0"/>
+<text x="1065.00" y="1118.24" font-size="19.00" font-weight="400" textLength="64.20" lengthAdjust="spacingAndGlyphs">verified</text>
+<rect x="759" y="1158" width="582" height="166" stroke="black" fill="none" stroke-width="1.8" />
+<text x="774.00" y="1192.52" font-size="24.00" font-weight="700" textLength="216.00" lengthAdjust="spacingAndGlyphs">验收结果与交付记录</text>
+<polyline points="759,1209 1341,1209" fill="none" stroke="black" stroke-width="1.2" />
+<text x="774.00" y="1235.62" font-size="21.00" font-weight="400" textLength="384.56" lengthAdjust="spacingAndGlyphs">单人：finish + closeAfter 合并验收与结单</text>
+<text x="774.00" y="1273.95" font-size="21.00" font-weight="400" textLength="366.93" lengthAdjust="spacingAndGlyphs">多人：成员回收后由组长 accept、close</text>
+<text x="774.00" y="1312.29" font-size="21.00" font-weight="400" textLength="420.00" lengthAdjust="spacingAndGlyphs">保存通过版本，后续按当前版本核对交付状态</text>
+<rect x="44" y="1158" width="582" height="166" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="1192.52" font-size="24.00" font-weight="700" textLength="232.31" lengthAdjust="spacingAndGlyphs">重验入口  qualityView</text>
+<polyline points="44,1209 626,1209" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="1235.62" font-size="21.00" font-weight="400" textLength="210.00" lengthAdjust="spacingAndGlyphs">读取新版本与未满足项</text>
+<text x="59.00" y="1273.95" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">修订成果后，重新核对发生变化的部分</text>
+<text x="59.00" y="1312.29" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">新版评审记录保留对应的版本标识</text>
+<rect x="1474" y="1158" width="582" height="166" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1489.00" y="1192.52" font-size="24.00" font-weight="700" textLength="208.69" lengthAdjust="spacingAndGlyphs">交付检查  delivered</text>
+<polyline points="1474,1209 2056,1209" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1489.00" y="1235.62" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">读取工单保存的验收版本</text>
+<text x="1489.00" y="1273.95" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">核对当前目标、文件和成果版本</text>
+<text x="1489.00" y="1312.29" font-size="21.00" font-weight="400" textLength="248.80" lengthAdjust="spacingAndGlyphs">匹配时返回 delivered=true</text>
+<polyline points="1341,1241 1474,1241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1474,1241 1461.0,1247.0 1461.0,1235.0"/>
+<text x="1369.50" y="1226.74" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">核实版本</text>
+<polyline points="336,1158 336,1106 718,1106 718,1017 759,1017" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="759,1017 746.0,1023.0 746.0,1011.0"/>
+<text x="440.50" y="1091.74" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">修订后重验</text>
+</svg>

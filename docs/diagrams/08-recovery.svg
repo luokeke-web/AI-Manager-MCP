@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>后台进程、任务租约与中断恢复</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="504.00" lengthAdjust="spacingAndGlyphs">后台进程、任务租约与中断恢复</text>
+<text x="1195.74" y="58.45" font-size="21.00" font-weight="400" textLength="860.26" lengthAdjust="spacingAndGlyphs">Store.reserveStart / register / claim / pulse / save　实线：调用或状态变更　虚线：条件分支</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="123" width="563" height="148" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="157.52" font-size="24.00" font-weight="700" textLength="257.62" lengthAdjust="spacingAndGlyphs">启动来源  recovery.start</text>
+<polyline points="44,174 607,174" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="197.62" font-size="21.00" font-weight="400" textLength="428.20" lengthAdjust="spacingAndGlyphs">受管连接检查、提交任务、recover：自动模式</text>
+<text x="59.00" y="229.96" font-size="21.00" font-weight="400" textLength="379.31" lengthAdjust="spacingAndGlyphs">start：显式启动，可处理已核实的旧队列</text>
+<text x="59.00" y="262.29" font-size="21.00" font-weight="400" textLength="349.21" lengthAdjust="spacingAndGlyphs">调用 Store.reserveStart 读取当前状态</text>
+<rect x="770" y="123" width="571" height="148" stroke="black" fill="none" stroke-width="1.8" />
+<text x="785.00" y="157.52" font-size="24.00" font-weight="700" textLength="276.09" lengthAdjust="spacingAndGlyphs">启动判断  Store.readiness</text>
+<polyline points="770,174 1341,174" fill="none" stroke="black" stroke-width="1.2" />
+<text x="785.00" y="197.62" font-size="21.00" font-weight="400" textLength="378.00" lengthAdjust="spacingAndGlyphs">核对模式、手动停止标记及进程存活状态</text>
+<text x="785.00" y="229.96" font-size="21.00" font-weight="400" textLength="378.00" lengthAdjust="spacingAndGlyphs">读取启动占位、已有队列和失败冷却期限</text>
+<text x="785.00" y="262.29" font-size="21.00" font-weight="400" textLength="362.91" lengthAdjust="spacingAndGlyphs">满足启动条件时生成 nonce 和截止时间</text>
+<rect x="1504" y="123" width="552" height="148" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1519.00" y="157.52" font-size="24.00" font-weight="700" textLength="216.00" lengthAdjust="spacingAndGlyphs">已有进程或需要核对</text>
+<polyline points="1504,174 2056,174" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1519.00" y="197.62" font-size="21.00" font-weight="400" textLength="221.24" lengthAdjust="spacingAndGlyphs">running：已有可用实例</text>
+<text x="1519.00" y="229.96" font-size="21.00" font-weight="400" textLength="320.00" lengthAdjust="spacingAndGlyphs">starting / stopping：进程正在切换</text>
+<text x="1519.00" y="262.29" font-size="21.00" font-weight="400" textLength="433.70" lengthAdjust="spacingAndGlyphs">review_jobs / review_worker：核对队列或进程</text>
+<polyline points="607,198 770,198" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="770,198 757.0,204.0 757.0,192.0"/>
+<text x="650.50" y="183.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">启动请求</text>
+<polyline points="1341,198 1504,198" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1504,198 1491.0,204.0 1491.0,192.0"/>
+<text x="1384.50" y="183.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">返回状态</text>
+<rect x="44" y="367" width="563" height="151" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="401.52" font-size="24.00" font-weight="700" textLength="218.16" lengthAdjust="spacingAndGlyphs">进程心跳  store.beat</text>
+<polyline points="44,418 607,418" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="442.12" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">每秒检查进程归属和停止请求</text>
+<text x="59.00" y="475.45" font-size="21.00" font-weight="400" textLength="334.44" lengthAdjust="spacingAndGlyphs">续期后 daemon.until_ms 延长 12 秒</text>
+<text x="59.00" y="508.79" font-size="21.00" font-weight="400" textLength="321.48" lengthAdjust="spacingAndGlyphs">失去执行权时触发 AbortController</text>
+<rect x="770" y="367" width="571" height="151" stroke="black" fill="none" stroke-width="1.8" />
+<text x="785.00" y="401.52" font-size="24.00" font-weight="700" textLength="269.53" lengthAdjust="spacingAndGlyphs">启动工作进程  cli.ts serve</text>
+<polyline points="770,418 1341,418" fill="none" stroke="black" stroke-width="1.2" />
+<text x="785.00" y="442.12" font-size="21.00" font-weight="400" textLength="378.41" lengthAdjust="spacingAndGlyphs">子进程核对 nonce、进程状态及启动方式</text>
+<text x="785.00" y="475.45" font-size="21.00" font-weight="400" textLength="319.84" lengthAdjust="spacingAndGlyphs">写入 daemon 与 daemon_runtime</text>
+<text x="785.00" y="508.79" font-size="21.00" font-weight="400" textLength="297.69" lengthAdjust="spacingAndGlyphs">调度循环在空闲时等待 650 毫秒</text>
+<rect x="1504" y="367" width="552" height="151" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1519.00" y="401.52" font-size="24.00" font-weight="700" textLength="277.12" lengthAdjust="spacingAndGlyphs">启动失败  daemon_failure</text>
+<polyline points="1504,418 2056,418" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1519.00" y="442.12" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">保存故障类型和下一次可重试时间</text>
+<text x="1519.00" y="475.45" font-size="21.00" font-weight="400" textLength="307.45" lengthAdjust="spacingAndGlyphs">自动恢复在冷却期返回 cooldown</text>
+<text x="1519.00" y="508.79" font-size="21.00" font-weight="400" textLength="357.49" lengthAdjust="spacingAndGlyphs">手动停止后自动检查返回 manual_stop</text>
+<polyline points="1055,271 1055,367" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1055,367 1049.0,354.0 1061.0,354.0"/>
+<text x="1070.00" y="325.75" font-size="19.00" font-weight="400" textLength="128.03" lengthAdjust="spacingAndGlyphs">spawn + nonce</text>
+<polyline points="770,440 607,440" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="607,440 620.0,434.0 620.0,446.0"/>
+<text x="650.50" y="425.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">登记心跳</text>
+<polyline points="1341,440 1504,440" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1504,440 1491.0,446.0 1491.0,434.0"/>
+<text x="1403.50" y="425.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">异常</text>
+<rect x="44" y="629" width="563" height="151" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="663.52" font-size="24.00" font-weight="700" textLength="276.47" lengthAdjust="spacingAndGlyphs">后台任务租约  store.pulse</text>
+<polyline points="44,680 607,680" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="704.12" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">引擎每秒核对任务身份并续租</text>
+<text x="59.00" y="737.46" font-size="21.00" font-weight="400" textLength="343.88" lengthAdjust="spacingAndGlyphs">token 匹配且任务未到期才更新 lease</text>
+<text x="59.00" y="770.79" font-size="21.00" font-weight="400" textLength="244.12" lengthAdjust="spacingAndGlyphs">后台任务租约期限为 12 秒</text>
+<rect x="770" y="629" width="571" height="151" stroke="black" fill="none" stroke-width="1.8" />
+<text x="785.00" y="663.52" font-size="24.00" font-weight="700" textLength="229.69" lengthAdjust="spacingAndGlyphs">领取任务  Store.claim</text>
+<polyline points="770,680 1341,680" fill="none" stroke="black" stroke-width="1.2" />
+<text x="785.00" y="704.12" font-size="21.00" font-weight="400" textLength="329.03" lengthAdjust="spacingAndGlyphs">优先按 updated、created 时间排序</text>
+<text x="785.00" y="737.46" font-size="21.00" font-weight="400" textLength="307.37" lengthAdjust="spacingAndGlyphs">在写事务内分配新 token 和 lease</text>
+<text x="785.00" y="770.79" font-size="21.00" font-weight="400" textLength="311.80" lengthAdjust="spacingAndGlyphs">进入 running，写入 claimed 事件</text>
+<rect x="1504" y="629" width="552" height="151" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1519.00" y="663.52" font-size="24.00" font-weight="700" textLength="330.19" lengthAdjust="spacingAndGlyphs">过期任务恢复  lease_recovered</text>
+<polyline points="1504,680 2056,680" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1519.00" y="704.12" font-size="21.00" font-weight="400" textLength="400.23" lengthAdjust="spacingAndGlyphs">显式启动可重新领取已过期的 running 任务</text>
+<text x="1519.00" y="737.46" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">保留已完成的任务状态并累计中断次数</text>
+<text x="1519.00" y="770.79" font-size="21.00" font-weight="400" textLength="290.64" lengthAdjust="spacingAndGlyphs">恢复计数超过 3 时写入 blocked</text>
+<polyline points="1055,518 1055,629" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1055,629 1049.0,616.0 1061.0,616.0"/>
+<text x="1070.00" y="580.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">事务领取</text>
+<polyline points="770,705 607,705" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="607,705 620.0,699.0 620.0,711.0"/>
+<text x="642.89" y="690.75" font-size="19.00" font-weight="400" textLength="91.21" lengthAdjust="spacingAndGlyphs">分配 token</text>
+<polyline points="1504,705 1341,705" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1341,705 1354.0,699.0 1354.0,711.0"/>
+<text x="1384.50" y="690.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">显式恢复</text>
+<rect x="44" y="884" width="563" height="148" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="918.52" font-size="24.00" font-weight="700" textLength="250.50" lengthAdjust="spacingAndGlyphs">中断与停止  suspended</text>
+<polyline points="44,935 607,935" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="958.62" font-size="21.00" font-weight="400" textLength="399.00" lengthAdjust="spacingAndGlyphs">进程收到停止信号，执行引擎取消当前工作</text>
+<text x="59.00" y="990.96" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">满足归属检查时保存进度并重新排队</text>
+<text x="59.00" y="1023.29" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">释放任务令牌，清理进程登记</text>
+<rect x="770" y="884" width="571" height="148" stroke="black" fill="none" stroke-width="1.8" />
+<text x="785.00" y="918.52" font-size="24.00" font-weight="700" textLength="219.94" lengthAdjust="spacingAndGlyphs">状态提交  Store.save</text>
+<polyline points="770,935 1341,935" fill="none" stroke="black" stroke-width="1.2" />
+<text x="785.00" y="958.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">再次核对工作进程和任务令牌</text>
+<text x="785.00" y="990.96" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">在同一事务写入状态、事件和审计记录</text>
+<text x="785.00" y="1023.29" font-size="21.00" font-weight="400" textLength="247.82" lengthAdjust="spacingAndGlyphs">终态清空 token，租约归零</text>
+<rect x="1504" y="884" width="552" height="148" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1519.00" y="918.52" font-size="24.00" font-weight="700" textLength="344.06" lengthAdjust="spacingAndGlyphs">检查进度恢复  check-recovery.ts</text>
+<polyline points="1504,935 2056,935" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1519.00" y="958.62" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">核对轮次、候选版本、结果摘要与事件</text>
+<text x="1519.00" y="990.96" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">匹配时恢复完整结果或连续通过的前缀</text>
+<text x="1519.00" y="1023.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">从首项没有有效结果的检查继续</text>
+<polyline points="1055,780 1055,884" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1055,884 1049.0,871.0 1061.0,871.0"/>
+<text x="1070.00" y="838.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">执行进度与结果</text>
+<polyline points="326,780 326,884" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="326,884 320.0,871.0 332.0,871.0"/>
+<text x="341.00" y="838.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">中断信号</text>
+<polyline points="607,961 770,961" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="770,961 757.0,967.0 757.0,955.0"/>
+<text x="650.50" y="946.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">保存进度</text>
+<polyline points="1504,961 1341,961" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1341,961 1354.0,955.0 1354.0,967.0"/>
+<text x="1384.50" y="946.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">检查结果</text>
+<rect x="44" y="1070" width="2012" height="305" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="482,1070 482,1375" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="1155,1070 1155,1375" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1103.60" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">状态或事件</text>
+<text x="494.00" y="1103.60" font-size="20.00" font-weight="700" textLength="40.00" lengthAdjust="spacingAndGlyphs">来源</text>
+<text x="1167.00" y="1103.60" font-size="20.00" font-weight="700" textLength="80.00" lengthAdjust="spacingAndGlyphs">对应处理</text>
+<polyline points="44,1123 2056,1123" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1161.60" font-size="20.00" font-weight="400" textLength="157.11" lengthAdjust="spacingAndGlyphs">queued / running</text>
+<text x="494.00" y="1161.60" font-size="20.00" font-weight="400" textLength="140.00" lengthAdjust="spacingAndGlyphs">正常入队或领取</text>
+<text x="1167.00" y="1161.60" font-size="20.00" font-weight="400" textLength="590.00" lengthAdjust="spacingAndGlyphs">自动启动先检查原队列；发现未核实的在途任务时返回 review_jobs</text>
+<polyline points="44,1186 2056,1186" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1224.60" font-size="20.00" font-weight="400" textLength="102.42" lengthAdjust="spacingAndGlyphs">check_retry</text>
+<text x="494.00" y="1224.60" font-size="20.00" font-weight="400" textLength="180.00" lengthAdjust="spacingAndGlyphs">检查子进程未能启动</text>
+<text x="1167.00" y="1224.60" font-size="20.00" font-weight="400" textLength="515.31" lengthAdjust="spacingAndGlyphs">重新核对候选后只重试当前项；重复启动失败进入 blocked</text>
+<polyline points="44,1249 2056,1249" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1287.60" font-size="20.00" font-weight="400" textLength="128.67" lengthAdjust="spacingAndGlyphs">reroute / retry</text>
+<text x="494.00" y="1287.60" font-size="20.00" font-weight="400" textLength="340.00" lengthAdjust="spacingAndGlyphs">明确的模型配置拒绝或可恢复运行异常</text>
+<text x="1167.00" y="1287.60" font-size="20.00" font-weight="400" textLength="460.00" lengthAdjust="spacingAndGlyphs">在调用预算允许时重新排队；保存失败次数或排除项</text>
+<polyline points="44,1312 2056,1312" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1350.60" font-size="20.00" font-weight="400" textLength="211.25" lengthAdjust="spacingAndGlyphs">stale / blocked / passed</text>
+<text x="494.00" y="1350.60" font-size="20.00" font-weight="400" textLength="320.00" lengthAdjust="spacingAndGlyphs">版本变化、处理受阻或候选复核通过</text>
+<text x="1167.00" y="1350.60" font-size="20.00" font-weight="400" textLength="500.00" lengthAdjust="spacingAndGlyphs">结束本次领取；只有通过且仍然有效的候选可以导出补丁</text>
+</svg>

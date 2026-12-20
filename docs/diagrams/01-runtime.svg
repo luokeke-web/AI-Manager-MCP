@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>系统部署与进程通信</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="324.00" lengthAdjust="spacingAndGlyphs">系统部署与进程通信</text>
+<text x="1504.75" y="58.45" font-size="21.00" font-weight="400" textLength="551.25" lengthAdjust="spacingAndGlyphs">AI-Manager 13.0.0　实线：调用与读写　虚线框：运行边界</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="29" y="105" width="458" height="1041" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="45.00" y="136.46" font-size="21.00" font-weight="700" textLength="84.00" lengthAdjust="spacingAndGlyphs">宿主应用</text>
+<rect x="557" y="105" width="458" height="1041" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="573.00" y="136.46" font-size="21.00" font-weight="700" textLength="132.56" lengthAdjust="spacingAndGlyphs">MCP 服务进程</text>
+<rect x="1085" y="105" width="458" height="1041" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="1101.00" y="136.46" font-size="21.00" font-weight="700" textLength="168.00" lengthAdjust="spacingAndGlyphs">命令行与后台管理</text>
+<rect x="1613" y="105" width="458" height="1041" stroke="black" fill="none" stroke-width="1.5" stroke-dasharray="10 7"/>
+<text x="1629.00" y="136.46" font-size="21.00" font-weight="700" textLength="210.00" lengthAdjust="spacingAndGlyphs">后台工作进程与子进程</text>
+<rect x="44" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="196.52" font-size="24.00" font-weight="700" textLength="127.50" lengthAdjust="spacingAndGlyphs">MCP 客户端</text>
+<polyline points="44,213 472,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="238.29" font-size="21.00" font-weight="400" textLength="278.99" lengthAdjust="spacingAndGlyphs">管理连接、工具清单与请求 ID</text>
+<text x="59.00" y="273.95" font-size="21.00" font-weight="400" textLength="262.66" lengthAdjust="spacingAndGlyphs">按行写入 JSON-RPC 2.0 请求</text>
+<text x="59.00" y="309.62" font-size="21.00" font-weight="400" textLength="298.92" lengthAdjust="spacingAndGlyphs">读取响应中的 content 和 isError</text>
+<rect x="572" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="196.52" font-size="24.00" font-weight="700" textLength="180.75" lengthAdjust="spacingAndGlyphs">协议入口  mcp.ts</text>
+<polyline points="572,213 1000,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="238.29" font-size="21.00" font-weight="400" textLength="222.30" lengthAdjust="spacingAndGlyphs">serveMcp 监听标准输入</text>
+<text x="587.00" y="273.95" font-size="21.00" font-weight="400" textLength="298.76" lengthAdjust="spacingAndGlyphs">handleLine 分派消息和工具调用</text>
+<text x="587.00" y="309.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">主线程处理握手、探活和工具列表</text>
+<rect x="1100" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="196.52" font-size="24.00" font-weight="700" textLength="181.59" lengthAdjust="spacingAndGlyphs">命令适配器  cli.ts</text>
+<polyline points="1100,213 1528,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="238.29" font-size="21.00" font-weight="400" textLength="334.61" lengthAdjust="spacingAndGlyphs">由主线程按命令启动 Node.js 子进程</text>
+<text x="1115.00" y="273.95" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">解析命令参数和标准输入</text>
+<text x="1115.00" y="309.62" font-size="21.00" font-weight="400" textLength="268.49" lengthAdjust="spacingAndGlyphs">向调用方返回单条 JSON 结果</text>
+<rect x="1628" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="196.52" font-size="24.00" font-weight="700" textLength="221.53" lengthAdjust="spacingAndGlyphs">后台入口  cli.ts serve</text>
+<polyline points="1628,213 2056,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="238.29" font-size="21.00" font-weight="400" textLength="235.27" lengthAdjust="spacingAndGlyphs">recovery.ts 注册工作进程</text>
+<text x="1643.00" y="273.95" font-size="21.00" font-weight="400" textLength="270.13" lengthAdjust="spacingAndGlyphs">登记 PID、程序版本与运行时</text>
+<text x="1643.00" y="309.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">按心跳检查是否仍持有执行权</text>
+<polyline points="472,241 572,241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="572,241 559.0,247.0 559.0,235.0"/>
+<text x="500.96" y="226.75" font-size="19.00" font-weight="400" textLength="42.08" lengthAdjust="spacingAndGlyphs">stdio</text>
+<polyline points="1000,241 1100,241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,241 1087.0,247.0 1087.0,235.0"/>
+<text x="1016.01" y="226.75" font-size="19.00" font-weight="400" textLength="67.98" lengthAdjust="spacingAndGlyphs">execFile</text>
+<polyline points="1528,241 1628,241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1628,241 1615.0,247.0 1615.0,235.0"/>
+<text x="1550.39" y="226.75" font-size="19.00" font-weight="400" textLength="55.22" lengthAdjust="spacingAndGlyphs">spawn</text>
+<rect x="44" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="465.52" font-size="24.00" font-weight="700" textLength="168.00" lengthAdjust="spacingAndGlyphs">组长与成员会话</text>
+<polyline points="44,482 472,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="507.29" font-size="21.00" font-weight="400" textLength="290.96" lengthAdjust="spacingAndGlyphs">分工、创建、复用和关闭 Agent</text>
+<text x="59.00" y="542.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">组长回传实际模型与推理档位</text>
+<text x="59.00" y="578.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">成员用各自的凭据领取和完成任务</text>
+<rect x="572" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="465.52" font-size="24.00" font-weight="700" textLength="272.62" lengthAdjust="spacingAndGlyphs">工单线程  team-worker.ts</text>
+<polyline points="572,482 1000,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="507.29" font-size="21.00" font-weight="400" textLength="284.57" lengthAdjust="spacingAndGlyphs">每个连接按需创建一个 Worker</text>
+<text x="587.00" y="542.96" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">接收请求和可选模型目录</text>
+<text x="587.00" y="578.62" font-size="21.00" font-weight="400" textLength="302.04" lengthAdjust="spacingAndGlyphs">调用 coordinate 并回传执行结果</text>
+<rect x="1100" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="465.52" font-size="24.00" font-weight="700" textLength="285.38" lengthAdjust="spacingAndGlyphs">任务登记  spec.ts / store.ts</text>
+<polyline points="1100,482 1528,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="507.29" font-size="21.00" font-weight="400" textLength="218.37" lengthAdjust="spacingAndGlyphs">解析 jobs 下的任务定义</text>
+<text x="1115.00" y="542.96" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">解析项目路径、保存输入与检查项快照</text>
+<text x="1115.00" y="578.62" font-size="21.00" font-weight="400" textLength="239.37" lengthAdjust="spacingAndGlyphs">写入 jobs 并记录初始事件</text>
+<rect x="1628" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="465.52" font-size="24.00" font-weight="700" textLength="206.72" lengthAdjust="spacingAndGlyphs">任务执行  engine.ts</text>
+<polyline points="1628,482 2056,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="507.29" font-size="21.00" font-weight="400" textLength="189.00" lengthAdjust="spacingAndGlyphs">领取任务快照和租约</text>
+<text x="1643.00" y="542.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">组织模块、模型请求与候选检查</text>
+<text x="1643.00" y="578.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">按任务版本保存进度和复核结论</text>
+<polyline points="258,320 258,431" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="258,431 252.0,418.0 264.0,418.0"/>
+<text x="274.00" y="382.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">宿主调度</text>
+<polyline points="786,320 786,431" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="786,431 780.0,418.0 792.0,418.0"/>
+<text x="802.00" y="382.25" font-size="19.00" font-weight="400" textLength="111.25" lengthAdjust="spacingAndGlyphs">postMessage</text>
+<polyline points="1230,320 1230,431" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1230,431 1224.0,418.0 1236.0,418.0"/>
+<text x="1246.00" y="382.25" font-size="19.00" font-weight="400" textLength="59.30" lengthAdjust="spacingAndGlyphs">submit</text>
+<polyline points="1774,320 1774,431" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1774,431 1768.0,418.0 1780.0,418.0"/>
+<text x="1790.00" y="382.25" font-size="19.00" font-weight="400" textLength="129.29" lengthAdjust="spacingAndGlyphs">claim / execute</text>
+<rect x="44" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="734.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">原生执行环境</text>
+<polyline points="44,751 472,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="776.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">使用宿主提供的文件和工具权限</text>
+<text x="59.00" y="811.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">直接处理授权范围内的项目文件</text>
+<text x="59.00" y="847.62" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">检查结果由会话提交给工单协调器</text>
+<rect x="572" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="734.52" font-size="24.00" font-weight="700" textLength="285.28" lengthAdjust="spacingAndGlyphs">工单协调器  team-board.ts</text>
+<polyline points="572,751 1000,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="776.29" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">身份与租约、任务池、消息和验收</text>
+<text x="587.00" y="811.96" font-size="21.00" font-weight="400" textLength="264.80" lengthAdjust="spacingAndGlyphs">通过 swarm.ts 生成调度动作</text>
+<text x="587.00" y="847.62" font-size="21.00" font-weight="400" textLength="307.37" lengthAdjust="spacingAndGlyphs">通过 quality.ts 绑定当前成果版本</text>
+<rect x="1100" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="734.52" font-size="24.00" font-weight="700" textLength="213.47" lengthAdjust="spacingAndGlyphs">后台任务存储  Store</text>
+<polyline points="1100,751 1528,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="776.29" font-size="21.00" font-weight="400" textLength="270.38" lengthAdjust="spacingAndGlyphs">jobs：快照、租约和执行状态</text>
+<text x="1115.00" y="811.96" font-size="21.00" font-weight="400" textLength="313.61" lengthAdjust="spacingAndGlyphs">events：领取、变更、检查和复核</text>
+<text x="1115.00" y="847.62" font-size="21.00" font-weight="400" textLength="335.51" lengthAdjust="spacingAndGlyphs">daemon 系列表：进程、启动与恢复</text>
+<rect x="1628" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="734.52" font-size="24.00" font-weight="700" textLength="194.44" lengthAdjust="spacingAndGlyphs">模型适配  agent.ts</text>
+<polyline points="1628,751 2056,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="776.29" font-size="21.00" font-weight="400" textLength="285.63" lengthAdjust="spacingAndGlyphs">Codex CLI 或分角色 HTTP 服务</text>
+<text x="1643.00" y="811.96" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">读取结构化输出和用量事件</text>
+<text x="1643.00" y="847.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">开发输出交给引擎生成候选文件</text>
+<polyline points="258,589 258,700" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="258,700 252.0,687.0 264.0,687.0"/>
+<text x="274.00" y="651.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">调用工具</text>
+<polyline points="786,589 786,700" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="786,700 780.0,687.0 792.0,687.0"/>
+<text x="802.00" y="651.25" font-size="19.00" font-weight="400" textLength="92.33" lengthAdjust="spacingAndGlyphs">coordinate</text>
+<polyline points="1314,589 1314,700" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1314,700 1308.0,687.0 1320.0,687.0"/>
+<text x="1330.00" y="651.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">写入任务</text>
+<polyline points="1814,589 1814,700" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1814,700 1808.0,687.0 1820.0,687.0"/>
+<text x="1830.00" y="651.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">模型调用</text>
+<polyline points="1628,499 1578,499 1578,782 1528,782" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1528,782 1541.0,776.0 1541.0,788.0"/>
+<text x="1420.93" y="649.75" font-size="19.00" font-weight="400" textLength="93.07" lengthAdjust="spacingAndGlyphs">领取 / 保存</text>
+<rect x="44" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="1003.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">项目文件系统</text>
+<polyline points="44,1020 472,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="1045.29" font-size="21.00" font-weight="400" textLength="210.00" lengthAdjust="spacingAndGlyphs">项目源码、测试、文档</text>
+<text x="59.00" y="1080.95" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">原生执行按工作区权限读写</text>
+<text x="59.00" y="1116.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">后台读取声明的文件作为快照</text>
+<rect x="572" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="1003.52" font-size="24.00" font-weight="700" textLength="253.31" lengthAdjust="spacingAndGlyphs">协作状态  room-state.ts</text>
+<polyline points="572,1020 1000,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="1045.29" font-size="21.00" font-weight="400" textLength="276.45" lengthAdjust="spacingAndGlyphs">rooms 保存当前工单和任务池</text>
+<text x="587.00" y="1080.95" font-size="21.00" font-weight="400" textLength="288.91" lengthAdjust="spacingAndGlyphs">room_drafts 单独保存历史正文</text>
+<text x="587.00" y="1116.62" font-size="21.00" font-weight="400" textLength="351.26" lengthAdjust="spacingAndGlyphs">participants 与 mailbox 保存成员消息</text>
+<rect x="1100" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="1003.52" font-size="24.00" font-weight="700" textLength="252.28" lengthAdjust="spacingAndGlyphs">数据库连接  node:sqlite</text>
+<polyline points="1100,1020 1528,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="1045.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">同一数据目录内共享数据库文件</text>
+<text x="1115.00" y="1080.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">以事务协调不同进程和线程的写入</text>
+<text x="1115.00" y="1116.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">按任务租约校验后台状态提交</text>
+<rect x="1628" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="1003.52" font-size="24.00" font-weight="700" textLength="305.25" lengthAdjust="spacingAndGlyphs">检查进程  node --permission</text>
+<polyline points="1628,1020 2056,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="1045.29" font-size="21.00" font-weight="400" textLength="290.06" lengthAdjust="spacingAndGlyphs">verify.ts 以候选目录为工作目录</text>
+<text x="1643.00" y="1080.95" font-size="21.00" font-weight="400" textLength="210.00" lengthAdjust="spacingAndGlyphs">脚本通过标准输入执行</text>
+<text x="1643.00" y="1116.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">向引擎返回退出码及观测结果</text>
+<polyline points="258,858 258,969" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="258,969 252.0,956.0 264.0,956.0"/>
+<text x="274.00" y="920.25" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">读写</text>
+<polyline points="786,858 786,969" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="786,969 780.0,956.0 792.0,956.0"/>
+<text x="802.00" y="920.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">工单事务</text>
+<polyline points="1314,858 1314,969" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1314,969 1308.0,956.0 1320.0,956.0"/>
+<text x="1330.00" y="920.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">任务事务</text>
+<polyline points="1000,1048 1100,1048" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,1048 1087.0,1054.0 1087.0,1042.0"/>
+<text x="1033.34" y="1033.74" font-size="19.00" font-weight="400" textLength="33.32" lengthAdjust="spacingAndGlyphs">SQL</text>
+<polyline points="2056,510 2091,510 2091,1048 2056,1048" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="2056,1048 2069.0,1042.0 2069.0,1054.0"/>
+<rect x="44" y="1238" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="1272.52" font-size="24.00" font-weight="700" textLength="253.41" lengthAdjust="spacingAndGlyphs">便携入口  aim.mjs stdio</text>
+<polyline points="44,1289 472,1289" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="1314.29" font-size="21.00" font-weight="400" textLength="301.38" lengthAdjust="spacingAndGlyphs">客户端启动 aim.mjs 加载 mcp.ts</text>
+<text x="59.00" y="1349.95" font-size="21.00" font-weight="400" textLength="209.43" lengthAdjust="spacingAndGlyphs">仅公开 manager_team</text>
+<text x="59.00" y="1385.62" font-size="21.00" font-weight="400" textLength="237.40" lengthAdjust="spacingAndGlyphs">默认目录：~/.ai-manager</text>
+<rect x="572" y="1238" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="1272.52" font-size="24.00" font-weight="700" textLength="199.59" lengthAdjust="spacingAndGlyphs">受管入口  global.ts</text>
+<polyline points="572,1289 1000,1289" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="1314.29" font-size="21.00" font-weight="400" textLength="256.68" lengthAdjust="spacingAndGlyphs">注册 src/mcp.ts 与集成文件</text>
+<text x="587.00" y="1349.95" font-size="21.00" font-weight="400" textLength="316.15" lengthAdjust="spacingAndGlyphs">AIM_MANAGED=1，提供七个工具</text>
+<text x="587.00" y="1385.62" font-size="21.00" font-weight="400" textLength="286.12" lengthAdjust="spacingAndGlyphs">默认目录：安装目录下的 data/</text>
+<rect x="1100" y="1238" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="1272.52" font-size="24.00" font-weight="700" textLength="293.34" lengthAdjust="spacingAndGlyphs">持久化文件  manager.sqlite</text>
+<polyline points="1100,1289 1528,1289" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="1314.29" font-size="21.00" font-weight="400" textLength="280.05" lengthAdjust="spacingAndGlyphs">AIM_HOME 可指定数据根目录</text>
+<text x="1115.00" y="1349.95" font-size="21.00" font-weight="400" textLength="278.17" lengthAdjust="spacingAndGlyphs">WAL 日志与共享内存协调访问</text>
+<text x="1115.00" y="1385.62" font-size="21.00" font-weight="400" textLength="253.31" lengthAdjust="spacingAndGlyphs">离线迁移由 migrate.ts 负责</text>
+<rect x="1628" y="1238" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="1272.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">后台文件目录</text>
+<polyline points="1628,1289 2056,1289" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="1314.29" font-size="21.00" font-weight="400" textLength="260.53" lengthAdjust="spacingAndGlyphs">runs/：任务副本和检查输入</text>
+<text x="1643.00" y="1349.95" font-size="21.00" font-weight="400" textLength="310.08" lengthAdjust="spacingAndGlyphs">exports/：原始与候选文件的差异</text>
+<text x="1643.00" y="1385.62" font-size="21.00" font-weight="400" textLength="247.32" lengthAdjust="spacingAndGlyphs">worker.log：后台进程日志</text>
+<polyline points="1314,1127 1314,1238" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1314,1238 1308.0,1225.0 1320.0,1225.0"/>
+<text x="1330.00" y="1189.24" font-size="19.00" font-weight="400" textLength="87.50" lengthAdjust="spacingAndGlyphs">SQLite I/O</text>
+<polyline points="1780,1127 1780,1238" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1780,1238 1774.0,1225.0 1786.0,1225.0"/>
+<text x="1796.00" y="1189.24" font-size="19.00" font-weight="400" textLength="114.00" lengthAdjust="spacingAndGlyphs">读取候选目录</text>
+</svg>

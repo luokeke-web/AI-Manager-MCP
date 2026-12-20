@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>后台快照执行引擎</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="288.00" lengthAdjust="spacingAndGlyphs">后台快照执行引擎</text>
+<text x="1241.18" y="58.45" font-size="21.00" font-weight="400" textLength="814.82" lengthAdjust="spacingAndGlyphs">实线：数据和调用　虚线：返工路径　执行状态保存在 jobs.state，审计记录写入 events</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="196.52" font-size="24.00" font-weight="700" textLength="183.00" lengthAdjust="spacingAndGlyphs">任务定义  spec.ts</text>
+<polyline points="44,213 472,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="238.29" font-size="21.00" font-weight="400" textLength="194.99" lengthAdjust="spacingAndGlyphs">project / read / write</text>
+<text x="59.00" y="273.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">固定原始文件、检查脚本、预期值</text>
+<text x="59.00" y="309.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">记录模块依赖、轮次与调用预算</text>
+<rect x="572" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="196.52" font-size="24.00" font-weight="700" textLength="189.38" lengthAdjust="spacingAndGlyphs">任务队列  store.ts</text>
+<polyline points="572,213 1000,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="238.29" font-size="21.00" font-weight="400" textLength="281.53" lengthAdjust="spacingAndGlyphs">submit 保存 spec 与初始 state</text>
+<text x="587.00" y="273.95" font-size="21.00" font-weight="400" textLength="237.40" lengthAdjust="spacingAndGlyphs">claim 设置 token 与 lease</text>
+<text x="587.00" y="309.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">返回任务快照和上次保存的状态</text>
+<rect x="1100" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="196.52" font-size="24.00" font-weight="700" textLength="271.69" lengthAdjust="spacingAndGlyphs">执行入口  engine.execute</text>
+<polyline points="1100,213 1528,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="238.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">核对任务原文及源文件版本</text>
+<text x="1115.00" y="273.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">装载已完成任务、候选内容及用量</text>
+<text x="1115.00" y="309.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">恢复未完成的开发或复核阶段</text>
+<rect x="1628" y="162" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="196.52" font-size="24.00" font-weight="700" textLength="200.16" lengthAdjust="spacingAndGlyphs">模块计划  teams.ts</text>
+<polyline points="1628,213 2056,213" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="238.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">校验预设模块与已保存计划</text>
+<text x="1643.00" y="273.95" font-size="21.00" font-weight="400" textLength="254.05" lengthAdjust="spacingAndGlyphs">分层任务使用 planModules</text>
+<text x="1643.00" y="309.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">确定各模块可读和可写的文件</text>
+<polyline points="472,241 572,241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="572,241 559.0,247.0 559.0,235.0"/>
+<text x="503.00" y="226.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">冻结</text>
+<polyline points="1000,241 1100,241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,241 1087.0,247.0 1087.0,235.0"/>
+<text x="1031.00" y="226.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">领取</text>
+<polyline points="1528,241 1628,241" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1628,241 1615.0,247.0 1615.0,235.0"/>
+<text x="1559.00" y="226.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">计划</text>
+<rect x="44" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="465.52" font-size="24.00" font-weight="700" textLength="194.44" lengthAdjust="spacingAndGlyphs">模型适配  agent.ts</text>
+<polyline points="44,482 472,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="507.29" font-size="21.00" font-weight="400" textLength="271.03" lengthAdjust="spacingAndGlyphs">Codex 临时会话或 HTTP 请求</text>
+<text x="59.00" y="542.96" font-size="21.00" font-weight="400" textLength="247.49" lengthAdjust="spacingAndGlyphs">按角色提供 JSON 输出约束</text>
+<text x="59.00" y="578.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">解析文本、模型用量和结束状态</text>
+<rect x="572" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="465.52" font-size="24.00" font-weight="700" textLength="308.44" lengthAdjust="spacingAndGlyphs">路由与预算  routing / budget</text>
+<polyline points="572,482 1000,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="507.29" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">目录中的模型及可选推理档位</text>
+<text x="587.00" y="542.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">先预留用量，调用后按实测结算</text>
+<text x="587.00" y="578.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">明确拒绝模型选项时重新选路</text>
+<rect x="1100" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="465.52" font-size="24.00" font-weight="700" textLength="322.69" lengthAdjust="spacingAndGlyphs">上下文组装  prompt-budget.ts</text>
+<polyline points="1100,482 1528,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="507.29" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">读取模块范围和上游修改</text>
+<text x="1115.00" y="542.96" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">按剩余额度组装任务与文件片段</text>
+<text x="1115.00" y="578.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">同时在途的请求占用预留额度</text>
+<rect x="1628" y="431" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="465.52" font-size="24.00" font-weight="700" textLength="310.31" lengthAdjust="spacingAndGlyphs">开发调度  execution-policy.ts</text>
+<polyline points="1628,482 2056,482" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="507.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">按依赖与写入范围组织任务</text>
+<text x="1643.00" y="542.96" font-size="21.00" font-weight="400" textLength="270.54" lengthAdjust="spacingAndGlyphs">runDevelopers 控制并发窗口</text>
+<text x="1643.00" y="578.62" font-size="21.00" font-weight="400" textLength="347.81" lengthAdjust="spacingAndGlyphs">可配对的任务由 developer-pairs 判断</text>
+<polyline points="1772,320 1772,431" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1772,431 1766.0,418.0 1778.0,418.0"/>
+<text x="1788.00" y="382.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">模块任务</text>
+<polyline points="572,510 472,510" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="472,510 485.0,504.0 485.0,516.0"/>
+<text x="503.00" y="495.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">请求</text>
+<polyline points="1100,510 1000,510" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1000,510 1013.0,504.0 1013.0,516.0"/>
+<text x="1031.00" y="495.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">预算</text>
+<polyline points="1628,510 1528,510" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1528,510 1541.0,504.0 1541.0,516.0"/>
+<text x="1559.00" y="495.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">资料</text>
+<rect x="44" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="734.52" font-size="24.00" font-weight="700" textLength="306.38" lengthAdjust="spacingAndGlyphs">开发结果  developer-commit</text>
+<polyline points="44,751 472,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="776.29" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">解析模型返回的文件内容</text>
+<text x="59.00" y="811.96" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">核对任务允许改动的路径</text>
+<text x="59.00" y="847.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">合并结果，更新任务完成记录</text>
+<rect x="572" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="734.52" font-size="24.00" font-weight="700" textLength="228.09" lengthAdjust="spacingAndGlyphs">生成候选  materialize</text>
+<polyline points="572,751 1000,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="776.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">对照原始内容和必须保留的部分</text>
+<text x="587.00" y="811.96" font-size="21.00" font-weight="400" textLength="250.52" lengthAdjust="spacingAndGlyphs">写入 runs/ 下对应轮次目录</text>
+<text x="587.00" y="847.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">由任务定义和候选内容计算版本</text>
+<rect x="1100" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="734.52" font-size="24.00" font-weight="700" textLength="270.56" lengthAdjust="spacingAndGlyphs">候选检查  check-recovery</text>
+<polyline points="1100,751 1528,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="776.29" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">比对已保存检查记录和当前版本</text>
+<text x="1115.00" y="811.96" font-size="21.00" font-weight="400" textLength="269.06" lengthAdjust="spacingAndGlyphs">verify.ts 执行剩余的本地检查</text>
+<text x="1115.00" y="847.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">汇总结果、退出码及实际观测值</text>
+<rect x="1628" y="700" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="734.52" font-size="24.00" font-weight="700" textLength="259.69" lengthAdjust="spacingAndGlyphs">结果比较  spec.compare</text>
+<polyline points="1628,751 2056,751" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="776.29" font-size="21.00" font-weight="400" textLength="294.41" lengthAdjust="spacingAndGlyphs">逐项核对 expected 与 observed</text>
+<text x="1643.00" y="811.96" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">检查版本是否在验证期间改变</text>
+<text x="1643.00" y="847.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">分离未通过项与可用的检查证据</text>
+<polyline points="178,589 178,700" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="178,700 172.0,687.0 184.0,687.0"/>
+<text x="194.00" y="651.25" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">结构化文件内容</text>
+<polyline points="472,779 572,779" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="572,779 559.0,785.0 559.0,773.0"/>
+<text x="503.00" y="764.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">写入</text>
+<polyline points="1000,779 1100,779" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1100,779 1087.0,785.0 1087.0,773.0"/>
+<text x="1031.00" y="764.75" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">检查</text>
+<polyline points="1528,779 1628,779" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1628,779 1615.0,785.0 1615.0,773.0"/>
+<text x="1549.50" y="764.75" font-size="19.00" font-weight="400" textLength="57.00" lengthAdjust="spacingAndGlyphs">观测值</text>
+<polyline points="1842,700 1842,589" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1842,589 1848.0,602.0 1836.0,602.0"/>
+<text x="1860.00" y="650.75" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">失败项返工</text>
+<rect x="44" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="1003.52" font-size="24.00" font-weight="700" textLength="202.12" lengthAdjust="spacingAndGlyphs">补丁导出  report.ts</text>
+<polyline points="44,1020 472,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="1045.29" font-size="21.00" font-weight="400" textLength="263.48" lengthAdjust="spacingAndGlyphs">按任务 ID 查询可用交付版本</text>
+<text x="59.00" y="1080.95" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">生成原始与修改后的两套文件</text>
+<text x="59.00" y="1116.62" font-size="21.00" font-weight="400" textLength="351.26" lengthAdjust="spacingAndGlyphs">git diff --no-index 输出 changes.patch</text>
+<rect x="572" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.00" y="1003.52" font-size="24.00" font-weight="700" textLength="273.94" lengthAdjust="spacingAndGlyphs">候选交付  Store.summary</text>
+<polyline points="572,1020 1000,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="587.00" y="1045.29" font-size="21.00" font-weight="400" textLength="252.00" lengthAdjust="spacingAndGlyphs">保存候选目录、版本和证据</text>
+<text x="587.00" y="1080.95" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">读取时重新核对来源与候选文件</text>
+<text x="587.00" y="1116.62" font-size="21.00" font-weight="400" textLength="268.82" lengthAdjust="spacingAndGlyphs">当前有效版本才返回 delivery</text>
+<rect x="1100" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1115.00" y="1003.52" font-size="24.00" font-weight="700" textLength="219.94" lengthAdjust="spacingAndGlyphs">事务提交  Store.save</text>
+<polyline points="1100,1020 1528,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1115.00" y="1045.29" font-size="21.00" font-weight="400" textLength="310.82" lengthAdjust="spacingAndGlyphs">核对任务 token、租约和工作进程</text>
+<text x="1115.00" y="1080.95" font-size="21.00" font-weight="400" textLength="231.00" lengthAdjust="spacingAndGlyphs">写入复核意见及后继状态</text>
+<text x="1115.00" y="1116.62" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">将事件与状态在同一事务提交</text>
+<rect x="1628" y="969" width="428" height="158" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1643.00" y="1003.52" font-size="24.00" font-weight="700" textLength="179.44" lengthAdjust="spacingAndGlyphs">模型复核  review</text>
+<polyline points="1628,1020 2056,1020" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1643.00" y="1045.29" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">输入原始需求、候选内容和检查证据</text>
+<text x="1643.00" y="1080.95" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">核对来源和候选目录仍为当前版本</text>
+<text x="1643.00" y="1116.62" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">根据复核结论完成、返工或暂停</text>
+<polyline points="1782,858 1782,969" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1782,969 1776.0,956.0 1788.0,956.0"/>
+<text x="1798.00" y="920.25" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">比较通过</text>
+<polyline points="572,1048 472,1048" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="472,1048 485.0,1042.0 485.0,1054.0"/>
+<text x="503.00" y="1033.74" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">导出</text>
+<polyline points="1100,1048 1000,1048" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1000,1048 1013.0,1042.0 1013.0,1054.0"/>
+<text x="1031.00" y="1033.74" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">结果</text>
+<polyline points="1628,1048 1528,1048" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1528,1048 1541.0,1042.0 1541.0,1054.0"/>
+<text x="1559.00" y="1033.74" font-size="19.00" font-weight="400" textLength="38.00" lengthAdjust="spacingAndGlyphs">复核</text>
+<polyline points="2056,1048 2080,1048 2080,510 2056,510" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="2056,510 2069.0,504.0 2069.0,516.0"/>
+<rect x="44" y="1190" width="2012" height="214" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="374,1190 374,1404" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="1146,1190 1146,1404" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1221.60" font-size="20.00" font-weight="700" textLength="40.00" lengthAdjust="spacingAndGlyphs">状态</text>
+<text x="386.00" y="1221.60" font-size="20.00" font-weight="700" textLength="80.00" lengthAdjust="spacingAndGlyphs">产生原因</text>
+<text x="1158.00" y="1221.60" font-size="20.00" font-weight="700" textLength="200.00" lengthAdjust="spacingAndGlyphs">保留的数据与后续处理</text>
+<polyline points="44,1239 2056,1239" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1273.60" font-size="20.00" font-weight="400" textLength="42.34" lengthAdjust="spacingAndGlyphs">stale</text>
+<text x="386.00" y="1273.60" font-size="20.00" font-weight="400" textLength="360.00" lengthAdjust="spacingAndGlyphs">任务来源、候选目录或执行计划发生变化</text>
+<text x="1158.00" y="1273.60" font-size="20.00" font-weight="400" textLength="280.00" lengthAdjust="spacingAndGlyphs">记录变化原因，原版本结果失效</text>
+<polyline points="44,1294 2056,1294" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1328.60" font-size="20.00" font-weight="400" textLength="70.08" lengthAdjust="spacingAndGlyphs">blocked</text>
+<text x="386.00" y="1328.60" font-size="20.00" font-weight="400" textLength="360.00" lengthAdjust="spacingAndGlyphs">复核需要补充信息，或当前执行条件不足</text>
+<text x="1158.00" y="1328.60" font-size="20.00" font-weight="400" textLength="320.00" lengthAdjust="spacingAndGlyphs">保存受阻原因和已有进度，等待处理</text>
+<polyline points="44,1349 2056,1349" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1383.60" font-size="20.00" font-weight="400" textLength="62.89" lengthAdjust="spacingAndGlyphs">passed</text>
+<text x="386.00" y="1383.60" font-size="20.00" font-weight="400" textLength="380.00" lengthAdjust="spacingAndGlyphs">候选通过检查和复核，提交时版本仍然匹配</text>
+<text x="1158.00" y="1383.60" font-size="20.00" font-weight="400" textLength="441.25" lengthAdjust="spacingAndGlyphs">保存 delivery 与审计记录，供状态查询和差异导出</text>
+</svg>

@@ -1,0 +1,34 @@
+# Local dependencies and runtime data
+node_modules/
+/data/
+/runs/
+/exports/
+/candidates/
+/dist/
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.patch
+*.bak
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.codex/
+.agents/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+providers*.json
+*.local.json
+/profiles/
+# Local-only tests, benchmarks, examples and job definitions
+/tests/
+/examples/
+/jobs/
+*.test.*
+*.spec.*
+*-bench.*

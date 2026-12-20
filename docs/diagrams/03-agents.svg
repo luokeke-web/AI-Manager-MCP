@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>多 Agent 调度与宿主回执</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="400.22" lengthAdjust="spacingAndGlyphs">多 Agent 调度与宿主回执</text>
+<text x="1421.57" y="58.45" font-size="21.00" font-weight="400" textLength="634.43" lengthAdjust="spacingAndGlyphs">实线：发起调用　虚线：返回结果　同一 actionId 对应一次宿主动作</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="50.0" y="117" width="390.4" height="93" stroke="black" fill="none" stroke-width="1.8" />
+<text x="197.20" y="153.52" font-size="24.00" font-weight="700" textLength="96.00" lengthAdjust="spacingAndGlyphs">组长会话</text>
+<text x="198.70" y="189.75" font-size="19.00" font-weight="400" textLength="93.00" lengthAdjust="spacingAndGlyphs">MCP Client</text>
+<polyline points="245.2,210 245.2,1193" fill="none" stroke="black" stroke-width="1.4" stroke-dasharray="10 7"/>
+<rect x="452.3999999999999" y="117" width="390.4" height="93" stroke="black" fill="none" stroke-width="1.8" />
+<text x="587.60" y="153.52" font-size="24.00" font-weight="700" textLength="120.00" lengthAdjust="spacingAndGlyphs">工单协调器</text>
+<text x="587.15" y="189.75" font-size="19.00" font-weight="400" textLength="120.90" lengthAdjust="spacingAndGlyphs">team-board.ts</text>
+<polyline points="647.5999999999999,210 647.5999999999999,1193" fill="none" stroke="black" stroke-width="1.4" stroke-dasharray="10 7"/>
+<rect x="854.8" y="117" width="390.4" height="93" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1014.00" y="153.52" font-size="24.00" font-weight="700" textLength="72.00" lengthAdjust="spacingAndGlyphs">调度器</text>
+<text x="958.30" y="189.75" font-size="19.00" font-weight="400" textLength="183.39" lengthAdjust="spacingAndGlyphs">swarm.ts / strategy.ts</text>
+<polyline points="1050.0,210 1050.0,1193" fill="none" stroke="black" stroke-width="1.4" stroke-dasharray="10 7"/>
+<rect x="1257.1999999999998" y="117" width="390.4" height="93" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1380.40" y="153.52" font-size="24.00" font-weight="700" textLength="144.00" lengthAdjust="spacingAndGlyphs">宿主代理接口</text>
+<text x="1396.14" y="189.75" font-size="19.00" font-weight="400" textLength="112.52" lengthAdjust="spacingAndGlyphs">Host Adapter</text>
+<polyline points="1452.3999999999999,210 1452.3999999999999,1193" fill="none" stroke="black" stroke-width="1.4" stroke-dasharray="10 7"/>
+<rect x="1659.6" y="117" width="390.4" height="93" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1806.80" y="153.52" font-size="24.00" font-weight="700" textLength="96.00" lengthAdjust="spacingAndGlyphs">成员会话</text>
+<text x="1830.16" y="189.75" font-size="19.00" font-weight="400" textLength="49.28" lengthAdjust="spacingAndGlyphs">Agent</text>
+<polyline points="1854.8,210 1854.8,1193" fill="none" stroke="black" stroke-width="1.4" stroke-dasharray="10 7"/>
+<polyline points="245.2,273.0 647.5999999999999,273.0" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="647.5999999999999,273.0 634.5999999999999,279.0 634.5999999999999,267.0"/>
+<rect x="287.3140625" y="232.0" width="318.171875" height="36" fill="white"/>
+<text x="298.31" y="257.10" font-size="20.00" font-weight="400" textLength="296.17" lengthAdjust="spacingAndGlyphs">dispatch：任务、依赖、能力目录</text>
+<polyline points="647.5999999999999,322.3333333333333 1050.0,322.3333333333333" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050.0,322.3333333333333 1037.0,328.3333333333333 1037.0,316.3333333333333"/>
+<rect x="717.8" y="281.3333333333333" width="262.0" height="36" fill="white"/>
+<text x="728.80" y="306.43" font-size="20.00" font-weight="400" textLength="240.00" lengthAdjust="spacingAndGlyphs">检查身份、任务范围与预算</text>
+<polyline points="1050.0,350.6666666666667 1114.0,350.6666666666667 1114.0,378.6666666666667 1050.0,378.6666666666667" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050.0,378.6666666666667 1063.0,372.6666666666667 1063.0,384.6666666666667"/>
+<text x="1128.00" y="369.77" font-size="20.00" font-weight="400" textLength="240.00" lengthAdjust="spacingAndGlyphs">排序、选模、预留任务租约</text>
+<polyline points="1050.0,421.0 647.5999999999999,421.0" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="647.5999999999999,421.0 660.5999999999999,415.0 660.5999999999999,427.0"/>
+<rect x="698.9328125" y="380.0" width="299.734375" height="36" fill="white"/>
+<text x="709.93" y="405.10" font-size="20.00" font-weight="400" textLength="277.73" lengthAdjust="spacingAndGlyphs">待执行动作写入 slots[].pending</text>
+<polyline points="647.5999999999999,470.33333333333337 245.2,470.33333333333337" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="245.2,470.33333333333337 258.2,464.33333333333337 258.2,476.33333333333337"/>
+<rect x="292.5484375" y="429.33333333333337" width="307.703125" height="36" fill="white"/>
+<text x="303.55" y="454.43" font-size="20.00" font-weight="400" textLength="285.70" lengthAdjust="spacingAndGlyphs">动作 ID、成员、模型、推理档位</text>
+<polyline points="245.2,519.6666666666666 1452.3999999999999,519.6666666666666" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1452.3999999999999,519.6666666666666 1439.3999999999999,525.6666666666666 1439.3999999999999,513.6666666666666"/>
+<rect x="548.815625" y="478.66666666666663" width="599.96875" height="36" fill="white"/>
+<text x="559.82" y="503.77" font-size="20.00" font-weight="400" textLength="577.97" lengthAdjust="spacingAndGlyphs">spawn_agent / resume_agent / send_input：创建或复用指定成员</text>
+<polyline points="1452.3999999999999,569.0 245.2,569.0" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="245.2,569.0 258.2,563.0 258.2,575.0"/>
+<rect x="605.925" y="528.0" width="485.75" height="36" fill="white"/>
+<text x="616.92" y="553.10" font-size="20.00" font-weight="400" textLength="463.75" lengthAdjust="spacingAndGlyphs">实际 agentId、model、reasoning_effort 或失败原因</text>
+<polyline points="245.2,618.3333333333333 647.5999999999999,618.3333333333333" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="647.5999999999999,618.3333333333333 634.5999999999999,624.3333333333333 634.5999999999999,612.3333333333333"/>
+<rect x="325.009375" y="577.3333333333333" width="242.78125" height="36" fill="white"/>
+<text x="336.01" y="602.43" font-size="20.00" font-weight="400" textLength="220.78" lengthAdjust="spacingAndGlyphs">ack：动作 ID 与实际回执</text>
+<polyline points="647.5999999999999,667.6666666666667 1050.0,667.6666666666667" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050.0,667.6666666666667 1037.0,673.6666666666667 1037.0,661.6666666666667"/>
+<rect x="709.4015625" y="626.6666666666667" width="278.796875" height="36" fill="white"/>
+<text x="720.40" y="651.77" font-size="20.00" font-weight="400" textLength="256.80" lengthAdjust="spacingAndGlyphs">acknowledge：对照实测配置</text>
+<polyline points="1050.0,717.0 647.5999999999999,717.0" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="647.5999999999999,717.0 660.5999999999999,711.0 660.5999999999999,723.0"/>
+<rect x="717.8" y="676.0" width="262.0" height="36" fill="white"/>
+<text x="728.80" y="701.10" font-size="20.00" font-weight="400" textLength="240.00" lengthAdjust="spacingAndGlyphs">确认状态、成员及路由结果</text>
+<polyline points="647.5999999999999,766.3333333333333 245.2,766.3333333333333" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="245.2,766.3333333333333 258.2,760.3333333333333 258.2,772.3333333333333"/>
+<rect x="314.5796875" y="725.3333333333333" width="263.640625" height="36" fill="white"/>
+<text x="325.58" y="750.43" font-size="20.00" font-weight="400" textLength="241.64" lengthAdjust="spacingAndGlyphs">receipts、inbox、等待提示</text>
+<polyline points="245.2,815.6666666666666 1854.8,815.6666666666666" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1854.8,815.6666666666666 1841.8,821.6666666666666 1841.8,809.6666666666666"/>
+<rect x="839.0" y="774.6666666666666" width="422.0" height="36" fill="white"/>
+<text x="850.00" y="799.77" font-size="20.00" font-weight="400" textLength="400.00" lengthAdjust="spacingAndGlyphs">宿主回执匹配后，组长通知对应成员领取任务</text>
+<polyline points="1854.8,865.0 647.5999999999999,865.0" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="647.5999999999999,865.0 660.5999999999999,859.0 660.5999999999999,871.0"/>
+<rect x="1100.5515624999998" y="824.0" width="301.296875" height="36" fill="white"/>
+<text x="1111.55" y="849.10" font-size="20.00" font-weight="400" textLength="279.30" lengthAdjust="spacingAndGlyphs">next：本人身份与已知输入版本</text>
+<polyline points="647.5999999999999,914.3333333333334 1854.8,914.3333333333334" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="1854.8,914.3333333333334 1841.8,920.3333333333334 1841.8,908.3333333333334"/>
+<rect x="1024.9265624999998" y="873.3333333333334" width="452.546875" height="36" fill="white"/>
+<text x="1035.93" y="898.43" font-size="20.00" font-weight="400" textLength="430.55" lengthAdjust="spacingAndGlyphs">claimed：任务范围、租约、上游结果和变更资料</text>
+<polyline points="1854.8,963.6666666666666 647.5999999999999,963.6666666666666" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="647.5999999999999,963.6666666666666 660.5999999999999,957.6666666666666 660.5999999999999,969.6666666666666"/>
+<rect x="1012.1531249999998" y="922.6666666666666" width="478.09375" height="36" fill="white"/>
+<text x="1023.15" y="947.77" font-size="20.00" font-weight="400" textLength="456.09" lengthAdjust="spacingAndGlyphs">renew 续租；finish 提交结果、检查证据与实际用量</text>
+<polyline points="647.5999999999999,1013.0 1050.0,1013.0" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050.0,1013.0 1037.0,1019.0 1037.0,1007.0"/>
+<rect x="717.8" y="972.0" width="262.0" height="36" fill="white"/>
+<text x="728.80" y="997.10" font-size="20.00" font-weight="400" textLength="240.00" lengthAdjust="spacingAndGlyphs">结算预留，更新任务与反馈</text>
+<polyline points="245.2,1062.3333333333335 1452.3999999999999,1062.3333333333335" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1452.3999999999999,1062.3333333333335 1439.3999999999999,1068.3333333333335 1439.3999999999999,1056.3333333333335"/>
+<rect x="595.6515625" y="1021.3333333333335" width="506.296875" height="36" fill="white"/>
+<text x="606.65" y="1046.43" font-size="20.00" font-weight="400" textLength="484.30" lengthAdjust="spacingAndGlyphs">close_agent：收到回收任务后，关闭已停止工作的成员</text>
+<polyline points="1452.3999999999999,1111.6666666666665 245.2,1111.6666666666665" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 7"/>
+<polygon fill="black" points="245.2,1111.6666666666665 258.2,1105.6666666666665 258.2,1117.6666666666665"/>
+<rect x="647.8" y="1070.6666666666665" width="402.0" height="36" fill="white"/>
+<text x="658.80" y="1095.77" font-size="20.00" font-weight="400" textLength="380.00" lengthAdjust="spacingAndGlyphs">宿主返回关闭结果，组长据此确认回收动作</text>
+<polyline points="245.2,1161.0 647.5999999999999,1161.0" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="647.5999999999999,1161.0 634.5999999999999,1167.0 634.5999999999999,1155.0"/>
+<rect x="350.478125" y="1120.0" width="191.84375" height="36" fill="white"/>
+<text x="361.48" y="1145.10" font-size="20.00" font-weight="400" textLength="169.84" lengthAdjust="spacingAndGlyphs">ack：确认关闭结果</text>
+<rect x="44" y="1201" width="2012" height="188" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="449,1201 449,1389" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="1234,1201 1234,1389" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1234.10" font-size="20.00" font-weight="700" textLength="80.00" lengthAdjust="spacingAndGlyphs">关键状态</text>
+<text x="461.00" y="1234.10" font-size="20.00" font-weight="700" textLength="80.00" lengthAdjust="spacingAndGlyphs">触发条件</text>
+<text x="1246.00" y="1234.10" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">调度器处理</text>
+<polyline points="44,1253 2056,1253" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1293.60" font-size="20.00" font-weight="400" textLength="185.31" lengthAdjust="spacingAndGlyphs">matched / mismatch</text>
+<text x="461.00" y="1293.60" font-size="20.00" font-weight="400" textLength="377.97" lengthAdjust="spacingAndGlyphs">实际运行的模型和档位与派单一致 / 不一致</text>
+<text x="1246.00" y="1293.60" font-size="20.00" font-weight="400" textLength="537.81" lengthAdjust="spacingAndGlyphs">匹配后可领取；不匹配时标记成员 lost、释放任务并记为失败</text>
+<polyline points="44,1320 2056,1320" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1361.60" font-size="20.00" font-weight="400" textLength="105.94" lengthAdjust="spacingAndGlyphs">await_event</text>
+<text x="461.00" y="1361.60" font-size="20.00" font-weight="400" textLength="440.00" lengthAdjust="spacingAndGlyphs">成员均在执行，回执已确认，当前没有待处理消息</text>
+<text x="1246.00" y="1361.60" font-size="20.00" font-weight="400" textLength="500.00" lengthAdjust="spacingAndGlyphs">返回成员列表和最早租约到期时间；组长按宿主通知继续</text>
+</svg>

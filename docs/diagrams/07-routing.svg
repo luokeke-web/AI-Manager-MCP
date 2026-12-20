@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1440" viewBox="0 0 2100 1440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="black">
+<title>任务依赖、并发控制与模型选择</title>
+<rect width="2100" height="1440" fill="white"/>
+<text x="44.00" y="61.78" font-size="36.00" font-weight="700" textLength="504.00" lengthAdjust="spacingAndGlyphs">任务依赖、并发控制与模型选择</text>
+<text x="1489.00" y="58.45" font-size="21.00" font-weight="400" textLength="567.00" lengthAdjust="spacingAndGlyphs">原生调度器的三类输入：就绪任务、可用模型、成员占用情况</text>
+<polyline points="44,87 2056,87" fill="none" stroke="black" stroke-width="1.8" />
+<rect x="44" y="128" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="162.52" font-size="24.00" font-weight="700" textLength="156.56" lengthAdjust="spacingAndGlyphs">任务描述  Task</text>
+<polyline points="44,179 684,179" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="204.12" font-size="21.00" font-weight="400" textLength="301.30" lengthAdjust="spacingAndGlyphs">kind、files、after、owner、risk</text>
+<text x="59.00" y="239.46" font-size="21.00" font-weight="400" textLength="286.04" lengthAdjust="spacingAndGlyphs">complexity、needs、attempts</text>
+<text x="59.00" y="274.79" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">优先级、预计用量与依赖事实</text>
+<rect x="730" y="128" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="745.00" y="162.52" font-size="24.00" font-weight="700" textLength="234.38" lengthAdjust="spacingAndGlyphs">宿主能力  hostModels</text>
+<polyline points="730,179 1370,179" fill="none" stroke="black" stroke-width="1.2" />
+<text x="745.00" y="204.12" font-size="21.00" font-weight="400" textLength="236.99" lengthAdjust="spacingAndGlyphs">模型 ID、支持的推理档位</text>
+<text x="745.00" y="239.46" font-size="21.00" font-weight="400" textLength="211.23" lengthAdjust="spacingAndGlyphs">capabilities：能力声明</text>
+<text x="745.00" y="274.79" font-size="21.00" font-weight="400" textLength="372.26" lengthAdjust="spacingAndGlyphs">probes：同档实测；lifecycle：复用范围</text>
+<rect x="1416" y="128" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1431.00" y="162.52" font-size="24.00" font-weight="700" textLength="182.72" lengthAdjust="spacingAndGlyphs">运行状态  Swarm</text>
+<polyline points="1416,179 2056,179" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1431.00" y="204.12" font-size="21.00" font-weight="400" textLength="337.72" lengthAdjust="spacingAndGlyphs">slots：成员、实际模型、待确认动作</text>
+<text x="1431.00" y="239.46" font-size="21.00" font-weight="400" textLength="257.74" lengthAdjust="spacingAndGlyphs">tasks：执行中及已完成任务</text>
+<text x="1431.00" y="274.79" font-size="21.00" font-weight="400" textLength="295.31" lengthAdjust="spacingAndGlyphs">feedback：近期结果与执行时间</text>
+<rect x="44" y="389" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="423.52" font-size="24.00" font-weight="700" textLength="364.78" lengthAdjust="spacingAndGlyphs">依赖筛选  strategy.dispatchQueue</text>
+<polyline points="44,440 684,440" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="465.12" font-size="21.00" font-weight="400" textLength="350.27" lengthAdjust="spacingAndGlyphs">收集已通过任务的 ID，检查所有 after</text>
+<text x="59.00" y="500.45" font-size="21.00" font-weight="400" textLength="333.38" lengthAdjust="spacingAndGlyphs">上游尚未完成的任务列入 blockedBy</text>
+<text x="59.00" y="535.79" font-size="21.00" font-weight="400" textLength="325.25" lengthAdjust="spacingAndGlyphs">orderReady 排列当前可执行的任务</text>
+<rect x="730" y="389" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="745.00" y="423.52" font-size="24.00" font-weight="700" textLength="352.12" lengthAdjust="spacingAndGlyphs">候选匹配  host.ts / assignment.ts</text>
+<polyline points="730,440 1370,440" fill="none" stroke="black" stroke-width="1.2" />
+<text x="745.00" y="465.12" font-size="21.00" font-weight="400" textLength="273.00" lengthAdjust="spacingAndGlyphs">合并宿主声明和可见模型目录</text>
+<text x="745.00" y="500.45" font-size="21.00" font-weight="400" textLength="382.68" lengthAdjust="spacingAndGlyphs">按 needs 筛选，排除已被明确拒绝的模型</text>
+<text x="745.00" y="535.79" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">根据任务复杂度计算最低目标档位</text>
+<rect x="1416" y="389" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1431.00" y="423.52" font-size="24.00" font-weight="700" textLength="206.62" lengthAdjust="spacingAndGlyphs">成员筛选  swarm.ts</text>
+<polyline points="1416,440 2056,440" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1431.00" y="465.12" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">排除有在途动作或正在执行的成员</text>
+<text x="1431.00" y="500.45" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">核对负责人、任务范围与复核独立性</text>
+<text x="1431.00" y="535.79" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">比较实际配置、生命周期和已运行次数</text>
+<polyline points="315,285 315,389" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="315,389 309.0,376.0 321.0,376.0"/>
+<text x="330.00" y="343.75" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">任务依赖图</text>
+<polyline points="1001,285 1001,389" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1001,389 995.0,376.0 1007.0,376.0"/>
+<text x="1016.00" y="343.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">模型与档位集合</text>
+<polyline points="1687,285 1687,389" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1687,389 1681.0,376.0 1693.0,376.0"/>
+<text x="1702.00" y="343.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">成员和运行记录</text>
+<rect x="44" y="650" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="59.00" y="684.52" font-size="24.00" font-weight="700" textLength="220.59" lengthAdjust="spacingAndGlyphs">并发筛选  strategy.ts</text>
+<polyline points="44,701 684,701" fill="none" stroke="black" stroke-width="1.2" />
+<text x="59.00" y="726.12" font-size="21.00" font-weight="400" textLength="336.00" lengthAdjust="spacingAndGlyphs">同一负责人在一批中只分配一项任务</text>
+<text x="59.00" y="761.46" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">写任务与重叠文件的其他任务分开执行</text>
+<text x="59.00" y="796.79" font-size="21.00" font-weight="400" textLength="409.42" lengthAdjust="spacingAndGlyphs">根据风险、近期结果和 maxAgents 限制并发</text>
+<rect x="730" y="650" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="745.00" y="684.52" font-size="24.00" font-weight="700" textLength="243.75" lengthAdjust="spacingAndGlyphs">配置选择  assignModel</text>
+<polyline points="730,701 1370,701" fill="none" stroke="black" stroke-width="1.2" />
+<text x="745.00" y="726.12" font-size="21.00" font-weight="400" textLength="297.77" lengthAdjust="spacingAndGlyphs">输出模型 ID 与 reasoning_effort</text>
+<text x="745.00" y="761.46" font-size="21.00" font-weight="400" textLength="315.00" lengthAdjust="spacingAndGlyphs">列出目标档位、候选集和选择原因</text>
+<text x="745.00" y="796.79" font-size="21.00" font-weight="400" textLength="294.00" lengthAdjust="spacingAndGlyphs">能力证据区分同档实测与仅声明</text>
+<rect x="1416" y="650" width="640" height="157" stroke="black" fill="none" stroke-width="1.8" />
+<text x="1431.00" y="684.52" font-size="24.00" font-weight="700" textLength="264.28" lengthAdjust="spacingAndGlyphs">成员复用  locality / same</text>
+<polyline points="1416,701 2056,701" fill="none" stroke="black" stroke-width="1.2" />
+<text x="1431.00" y="726.12" font-size="21.00" font-weight="400" textLength="378.00" lengthAdjust="spacingAndGlyphs">优先选择满足要求且配置相同的空闲成员</text>
+<text x="1431.00" y="761.46" font-size="21.00" font-weight="400" textLength="357.00" lengthAdjust="spacingAndGlyphs">结合共享输入和上游资料减少重复读取</text>
+<text x="1431.00" y="796.79" font-size="21.00" font-weight="400" textLength="400.56" lengthAdjust="spacingAndGlyphs">单次使用的成员或运行满 6 次的成员需回收</text>
+<polyline points="315,546 315,650" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="315,650 309.0,637.0 321.0,637.0"/>
+<text x="330.00" y="604.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">就绪队列</text>
+<polyline points="1001,546 1001,650" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1001,650 995.0,637.0 1007.0,637.0"/>
+<text x="1016.00" y="604.75" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">满足能力的候选</text>
+<polyline points="1687,546 1687,650" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1687,650 1681.0,637.0 1693.0,637.0"/>
+<text x="1702.00" y="604.75" font-size="19.00" font-weight="400" textLength="76.00" lengthAdjust="spacingAndGlyphs">空闲成员</text>
+<rect x="518" y="916" width="1064" height="137" stroke="black" fill="none" stroke-width="1.8" />
+<text x="533.00" y="950.52" font-size="24.00" font-weight="700" textLength="306.38" lengthAdjust="spacingAndGlyphs">调度提交  assign / command</text>
+<polyline points="518,967 1582,967" fill="none" stroke="black" stroke-width="1.2" />
+<text x="533.00" y="995.96" font-size="21.00" font-weight="400" textLength="590.13" lengthAdjust="spacingAndGlyphs">分配成员，预留预计用量，创建任务租约并设置 started=false。</text>
+<text x="533.00" y="1038.95" font-size="21.00" font-weight="400" textLength="628.93" lengthAdjust="spacingAndGlyphs">把 actionId、宿主动作和模型配置写入待确认记录，随工单持久化。</text>
+<polyline points="364,807 364,879 699,879 699,916" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="699,916 693.0,903.0 705.0,903.0"/>
+<polyline points="1736,807 1736,879 1401,879 1401,916" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1401,916 1395.0,903.0 1407.0,903.0"/>
+<polyline points="1050,807 1050,916" fill="none" stroke="black" stroke-width="2" />
+<polygon fill="black" points="1050,916 1044.0,903.0 1056.0,903.0"/>
+<text x="1065.00" y="868.25" font-size="19.00" font-weight="400" textLength="133.00" lengthAdjust="spacingAndGlyphs">所选模型与档位</text>
+<text x="470.50" y="858.75" font-size="19.00" font-weight="400" textLength="95.00" lengthAdjust="spacingAndGlyphs">可执行任务</text>
+<text x="1488.50" y="858.75" font-size="19.00" font-weight="400" textLength="171.00" lengthAdjust="spacingAndGlyphs">可复用或新建的成员</text>
+<rect x="44" y="1092" width="2012" height="300" stroke="black" fill="none" stroke-width="1.8" />
+<polyline points="493,1092 493,1392" fill="none" stroke="black" stroke-width="1.2" />
+<polyline points="819,1092 819,1392" fill="none" stroke="black" stroke-width="1.2" />
+<text x="56.00" y="1125.10" font-size="20.00" font-weight="700" textLength="100.00" lengthAdjust="spacingAndGlyphs">任务复杂度</text>
+<text x="505.00" y="1125.10" font-size="20.00" font-weight="700" textLength="120.00" lengthAdjust="spacingAndGlyphs">目标推理档位</text>
+<text x="831.00" y="1125.10" font-size="20.00" font-weight="700" textLength="240.00" lengthAdjust="spacingAndGlyphs">结构条件可提高最低复杂度</text>
+<polyline points="44,1144 2056,1144" fill="none" stroke="black" stroke-width="1.7" />
+<text x="56.00" y="1182.10" font-size="20.00" font-weight="400" textLength="59.69" lengthAdjust="spacingAndGlyphs">simple</text>
+<text x="505.00" y="1182.10" font-size="20.00" font-weight="400" textLength="75.16" lengthAdjust="spacingAndGlyphs">medium</text>
+<text x="831.00" y="1182.10" font-size="20.00" font-weight="400" textLength="550.78" lengthAdjust="spacingAndGlyphs">直接使用任务复杂度作为起点；未指定时通常从 standard 开始</text>
+<polyline points="44,1206 2056,1206" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1244.10" font-size="20.00" font-weight="400" textLength="80.31" lengthAdjust="spacingAndGlyphs">standard</text>
+<text x="505.00" y="1244.10" font-size="20.00" font-weight="400" textLength="39.14" lengthAdjust="spacingAndGlyphs">high</text>
+<text x="831.00" y="1244.10" font-size="20.00" font-weight="400" textLength="280.00" lengthAdjust="spacingAndGlyphs">存在上游依赖，或涉及多个文件</text>
+<polyline points="44,1268 2056,1268" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1306.10" font-size="20.00" font-weight="400" textLength="76.33" lengthAdjust="spacingAndGlyphs">complex</text>
+<text x="505.00" y="1306.10" font-size="20.00" font-weight="400" textLength="49.14" lengthAdjust="spacingAndGlyphs">xhigh</text>
+<text x="831.00" y="1306.10" font-size="20.00" font-weight="400" textLength="740.00" lengthAdjust="spacingAndGlyphs">复核任务、风险任务、至少两个依赖、至少五个文件或首次重试，满足任一条件即可</text>
+<polyline points="44,1330 2056,1330" fill="none" stroke="black" stroke-width="1" />
+<text x="56.00" y="1368.10" font-size="20.00" font-weight="400" textLength="59.45" lengthAdjust="spacingAndGlyphs">critical</text>
+<text x="505.00" y="1368.10" font-size="20.00" font-weight="400" textLength="38.52" lengthAdjust="spacingAndGlyphs">max</text>
+<text x="831.00" y="1368.10" font-size="20.00" font-weight="400" textLength="660.00" lengthAdjust="spacingAndGlyphs">同一任务已有至少两次执行尝试。最终配置还取决于可用模型和宿主能力。</text>
+</svg>
